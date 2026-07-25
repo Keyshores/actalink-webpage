@@ -14,6 +14,8 @@ Actalink connects every stage of the stablecoin payment journey through four pro
 - [Home](https://acta.link/): Overview of the Actalink platform and the four-product stablecoin payment flow (Store → Deposit → Accept → Spend).
 - [Products](https://acta.link/#products): Details on Bexo, OpenDeposit, ActaPay and Straight.
 - [About us](https://acta.link/about-us): Company mission, story, values and team.
+- [Privacy Policy](https://acta.link/privacy): How Actalink handles personal information on its website.
+- [Terms of Service](https://acta.link/terms): Terms governing use of the Actalink website.
 
 ## Blog
 

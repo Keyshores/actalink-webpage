@@ -6,6 +6,8 @@ import Landing from "@/pages/Landing";
 import BlogList from "@/pages/BlogList";
 import BlogPost from "@/pages/BlogPost";
 import AboutUs from "@/pages/AboutUs";
+import Privacy from "@/pages/Privacy";
+import Terms from "@/pages/Terms";
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -48,6 +50,8 @@ function App() {
           <Route path="/blogs" element={<BlogList />} />
           <Route path="/blogs/:slug" element={<BlogPost />} />
           <Route path="/about-us" element={<AboutUs />} />
+          <Route path="/privacy" element={<Privacy />} />
+          <Route path="/terms" element={<Terms />} />
         </Routes>
       </BrowserRouter>
     </div>
