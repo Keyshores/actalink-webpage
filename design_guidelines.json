@@ -1,0 +1,144 @@
+{
+  "theme": "light",
+  "art_direction": "Editorial Fintech / Swiss Brutalist - Trust of a high-end institution with the tech-edge of Web3",
+  "colors": {
+    "primary_brand": "#FF5A36",
+    "primary_brand_hover": "#E04829",
+    "background_base": "#F9F9F8",
+    "surface_light": "#FFFFFF",
+    "surface_muted": "#F0F0EE",
+    "text_main": "#0C0C0C",
+    "text_secondary": "#595959",
+    "border_subtle": "rgba(12, 12, 12, 0.08)",
+    "forbidden_colors": [
+      "#7351B7",
+      "#1B93A4"
+    ]
+  },
+  "typography": {
+    "headings": "Playfair Display",
+    "body": "Manrope",
+    "technical_tags_overlines": "JetBrains Mono",
+    "rules": [
+      "No Inter for headings.",
+      "Tight letter spacing on headings (tracking-tighter).",
+      "Wide letter spacing on technical tags (tracking-[0.2em] uppercase).",
+      "Fluid scaling for H1, max text-6xl."
+    ]
+  },
+  "visual_enhancers": {
+    "surfaces": "Crystal glassmorphism for sticky header (backdrop-blur-xl bg-white/70 with 1px border-black/5). Neumorphic flat styling with sharp 1px borders for bento grids.",
+    "textures": "Subtle paper grain/noise overlay on the main background to prevent digital flatness.",
+    "borders": "Expose the skeleton. Use 1px subtle borders (border-black/5) on grid items for a technical look."
+  },
+  "grids_and_layouts": {
+    "bento_grid": "Asymmetrical, col-span mixing for the products section. Leave empty cells for negative space.",
+    "spacing": "Generous. Use py-32 to py-40 for section gaps. Containers must have p-8 or p-12 internal padding."
+  },
+  "motion": {
+    "scrolling": "Lenis for smooth momentum scrolling (Mandatory).",
+    "hero_reveal": "Framer-motion masked line-by-line reveal for H1 text (y: '100%' to 0 with overflow-hidden wrapper).",
+    "parallax": "Subtle framer-motion parallax on the checkout screenshot floating in the hero.",
+    "marquee": "Slow editorial marquee for 'Integrate in hours. Grow Revenue' using react-fast-marquee or framer-motion.",
+    "micro_interactions": "Scale-down on button press. Hover state shifts background color and elevates shadow slightly."
+  },
+  "accessibility": {
+    "contrast": "Ensure APCA contrast ratios. Minimum 4.5:1 for small text. Text over images must have subtle gradient overlay.",
+    "focus_states": "High contrast focus rings focus:ring-2 focus:ring-orange-500.",
+    "testing": "All interactive elements MUST include data-testid attribute."
+  },
+  "media": {
+    "image_urls": {
+      "logo": {
+        "url": "/app/frontend/src/assets/actapay-logo.webp",
+        "description": "Actapay Wordmark Logo (Black)",
+        "category": "header, footer"
+      },
+      "hero_mockup": {
+        "url": "/app/frontend/src/assets/checkout-screenshot.webp",
+        "description": "Checkout UI Mockup with Orange Accents",
+        "category": "hero parallax"
+      },
+      "abstract_texture": {
+        "url": "https://images.unsplash.com/photo-1532456745301-b2c645d8b80d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2OTV8MHwxfHNlYXJjaHwzfHxhYnN0cmFjdCUyMGFyY2hpdGVjdHVyZSUyMHdoaXRlJTIwY2xlYW58ZW58MHx8fHwxNzgyNTA4MzEzfDA&ixlib=rb-4.1.0&q=85",
+        "description": "White concrete building facade pattern",
+        "category": "manifesto chapter clipped frames or background"
+      }
+    },
+    "rules": "Never use placeholders. Preserve actual asset URLs exactly as provided."
+  },
+  "3d_and_creative_libraries": {
+    "smooth_scroll": "lenis",
+    "animations": "framer-motion",
+    "icons": "lucide-react"
+  },
+  "sections_blueprint": [
+    {
+      "name": "Header",
+      "description": "Sticky at top, crystal glass background. Logo left, Nav (Products, Pricing, Compare, Networks & Developers) center, CTA 'Launch App' (link to '#') right as a solid black pill.",
+      "components": "nav, a, button"
+    },
+    {
+      "name": "Hero",
+      "description": "Massive typography with framer-motion line reveal. Text: 'Accept Stablecoins. Settle Instantly.' Dual CTAs: 'Launch Actapay' (Orange/Coral pill) & 'Watch Demo' (Ghost button with icon). Below text, the checkout-screenshot floats with subtle scroll-linked parallax.",
+      "components": "motion.h1, motion.div, button"
+    },
+    {
+      "name": "Editorial Marquee",
+      "description": "Massive Playfair Display outline text drifting slowly. 'Integrate in hours. Grow Revenue. —'",
+      "components": "Marquee (react-fast-marquee or framer-motion loop)"
+    },
+    {
+      "name": "Products (Manifesto Chapters)",
+      "description": "Numbered chapters (01, 02, 03, 04) in a Swiss grid. Each chapter has a status badge. 1) One time and Subscription Payment Links [Status: Live (Green badge)] 2) Commerce Checkouts [Status: Coming soon (Gray badge)] 3) On-Chain Point of Sale [Status: Coming Q4 2026 (Orange badge)] 4) Invoice Links [Status: Coming Q4 2026 (Orange badge)].",
+      "components": "Grid, Card, Badge"
+    },
+    {
+      "name": "Fintech Platform",
+      "description": "Payment Links APIs / SDK. A dark section or highly technical monospace section highlighting 'API-first' and 'webhooks'. Tech-focused look.",
+      "components": "Code snippets, Grid"
+    },
+    {
+      "name": "Compare",
+      "description": "Comparison table vs traditional payment gateways and other crypto processors. Minimalist borders.",
+      "components": "Table (Shadcn or Custom Grid)"
+    },
+    {
+      "name": "Pricing",
+      "description": "Bento layout. Paylinks 0.2%, Subscriptions 0.3% + gas, Invoices 0.2%, In-store 0.2%, Crypto POS 0.2%. Platform access & integration: Free. Fintech pricing: Contact us.",
+      "components": "Bento Grid Cards"
+    },
+    {
+      "name": "Networks & Developers",
+      "description": "Supported chains: Ethereum, Base, Polygon, Arbitrum, BNB Chain, Optimism. Stats: Realtime settlement, 99.99% uptime. Display as a sleek ticker or monospace tags.",
+      "components": "Badges/Tags, Grid"
+    },
+    {
+      "name": "CTA & Footer",
+      "description": "Massive footer CTA for Contact using Google Calendar link (https://calendar.app.google/NvQrVE19iJybn93J8). Social links (X, LinkedIn, YouTube) in footer. Large 'ACTAPAY' text at bottom.",
+      "components": "a, motion.div"
+    }
+  ],
+  "instructions_to_main_agent": [
+    "Initialize the React Vite project using standard Tailwind and Javascript (.jsx / .js files, NOT .tsx).",
+    "Install framer-motion, lucide-react, lenis, clsx, tailwind-merge.",
+    "Implement the exact wording and sections provided in the sections_blueprint.",
+    "Apply Playfair Display for headings and Manrope for body text by injecting Google Fonts link in index.html.",
+    "For the Hero line reveal, split text into words/lines, wrap in overflow-hidden, and animate y from '100%' to '0%'.",
+    "Include the provided logo and checkout-screenshot EXACTLY as the paths specify.",
+    "Set href for Contact CTA exactly to 'https://calendar.app.google/NvQrVE19iJybn93J8'. Set other app links to '#'.",
+    "Add data-testid attributes to all CTAs, navigation links, and product cards.",
+    "Use standard semantic HTML wrapped in Framer Motion (motion.div, motion.section) for animations."
+  ],
+  "UNIVERSAL GUIDELINES FOR MAIN AGENT": [
+    "You tend to converge toward generic, 'on distribution' outputs. Make this distinctive, Awwwards-level frontend.",
+    "DO NOT use Inter for headings. DO NOT center align the entire app.",
+    "Never use completely transparent backgrounds for the sticky header.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations.",
+    "Use 2-3x more spacing than feels comfortable. (e.g. py-32 instead of py-16).",
+    "Subtle grain textures and crisp 1px borders separate good from extraordinary.",
+    "NEVER use placeholder images. Only use the provided asset URLs.",
+    "Ensure data-testid attributes are present on all key elements for testing."
+  ]
+}
