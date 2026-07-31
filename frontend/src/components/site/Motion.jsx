@@ -16,7 +16,23 @@ export const Reveal = ({ children, delay = 0, y = 28, className = "", ...rest })
   </motion.div>
 );
 
-// Masked line-by-line reveal used in the hero.
+// Section header with a bold title + full-width divider (matches Products style)
+export const SectionHeader = ({ title, children, dark }) => (
+  <Reveal
+    className={`mb-10 sm:mb-14 flex flex-col sm:flex-row sm:items-baseline gap-3 sm:gap-8 border-b pb-6 ${
+      dark ? "border-white/10" : "border-black/10"
+    }`}
+  >
+    <h2
+      className={`font-display text-3xl sm:text-4xl font-extrabold tracking-tight ${
+        dark ? "text-white" : "text-[#0c0c0c]"
+      }`}
+    >
+      {title}
+    </h2>
+    {children}
+  </Reveal>
+);
 // `lines` is an array of strings. Each line is clipped and slides up.
 export const MaskedLines = ({ lines, className = "", lineClassName = "", startDelay = 0.15 }) => (
   <span className={className} aria-label={lines.join(" ")}>

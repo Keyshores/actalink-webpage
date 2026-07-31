@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, ArrowUpRight } from "lucide-react";
+import { Link } from "react-router-dom";
 import { NAV, ASSETS, LAUNCH_APP_LINK, LAUNCH_BEXO_LINK } from "./data";
 
 export default function Header() {
@@ -34,9 +35,9 @@ export default function Header() {
               : "bg-transparent border-transparent"
           }`}
         >
-          <a href="#top" data-testid="header-logo-link" className="flex items-center shrink-0">
+          <Link to="/" data-testid="header-logo-link" className="flex items-center shrink-0">
             <img src={ASSETS.logoImg} alt="Actalink" className="h-8 sm:h-10 w-auto" />
-          </a>
+          </Link>
 
           <nav className="hidden lg:flex items-center gap-7">
             {NAV.map((item) => (

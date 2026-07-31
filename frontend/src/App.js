@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import { Routes, Route } from "react-router-dom";
 import Lenis from "lenis";
 import "@/App.css";
 import Header from "@/components/site/Header";
@@ -11,6 +12,23 @@ import Pricing from "@/components/site/Pricing";
 import Networks from "@/components/site/Networks";
 import Blog from "@/components/site/Blog";
 import Footer from "@/components/site/Footer";
+import LegalPage from "@/components/pages/LegalPage";
+import { ABOUT, TERMS, PRIVACY } from "@/components/pages/legalContent";
+
+function Home() {
+  return (
+    <main>
+      <Hero />
+      <Marquee />
+      <Products />
+      <Pricing />
+      <Compare />
+      <Networks />
+      <Developers />
+      <Blog />
+    </main>
+  );
+}
 
 function App() {
   useEffect(() => {
@@ -51,16 +69,12 @@ function App() {
   return (
     <div className="App grain relative bg-[#f9f9f8] text-[#0c0c0c] antialiased">
       <Header />
-      <main>
-        <Hero />
-        <Marquee />
-        <Products />
-        <Pricing />
-        <Compare />
-        <Networks />
-        <Developers />
-        <Blog />
-      </main>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/about-us" element={<LegalPage {...ABOUT} />} />
+        <Route path="/terms" element={<LegalPage {...TERMS} />} />
+        <Route path="/privacy" element={<LegalPage {...PRIVACY} />} />
+      </Routes>
       <Footer />
     </div>
   );

@@ -1,5 +1,5 @@
 import { Check, X, Minus } from "lucide-react";
-import { Reveal } from "./Motion";
+import { Reveal, SectionHeader } from "./Motion";
 import { COMPARE_ROWS } from "./data";
 
 const cell = (val) => {
@@ -17,18 +17,12 @@ export default function Compare() {
   return (
     <section id="compare" data-testid="compare-section" className="py-24 sm:py-32 lg:py-40">
       <div className="mx-auto max-w-[1400px] px-4 sm:px-6">
-        <Reveal className="max-w-2xl mb-14 sm:mb-20">
-          <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#5451df]">
-            / Compare
-          </span>
-          <h2 className="mt-4 font-display font-bold leading-[0.98] tracking-tight text-[clamp(2rem,5vw,3.75rem)]">
-            Why teams switch <span className="text-[#5451df]">to Actalink.</span>
-          </h2>
-          <p className="mt-5 text-base sm:text-lg leading-relaxed text-[#595959]">
+        <SectionHeader title="Compare">
+          <p className="text-sm sm:text-base leading-relaxed text-[#595959] sm:max-w-md">
             Stablecoin rails against legacy card processors and generic crypto
             checkouts — measured on what actually matters to merchants.
           </p>
-        </Reveal>
+        </SectionHeader>
 
         <Reveal y={0} className="overflow-x-auto rounded-2xl border border-black/10 bg-white acta-shadow">
           <table data-testid="compare-table" className="w-full min-w-[720px] border-collapse text-left">

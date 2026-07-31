@@ -1,7 +1,8 @@
 import { motion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
+import { Link } from "react-router-dom";
 import { Reveal } from "./Motion";
-import { ASSETS, NAV, SOCIALS, CALENDAR_LINK, LAUNCH_APP_LINK } from "./data";
+import { ASSETS, NAV, SOCIALS, LEGAL_NAV, CALENDAR_LINK, LAUNCH_APP_LINK } from "./data";
 
 export default function Footer() {
   return (
@@ -83,17 +84,24 @@ export default function Footer() {
         </div>
       </div>
 
-      {/* Giant wordmark */}
-      <div className="relative z-10 overflow-hidden border-t border-white/10">
-        <p className="select-none text-center font-display font-bold tracking-tight text-outline-light leading-none py-6 text-[clamp(4rem,22vw,20rem)]">
-          actalink
-        </p>
-      </div>
+      {/* Giant wordmark removed */}
 
-      <div className="relative z-10 border-t border-white/10 py-6 text-center">
+      <div className="relative z-10 border-t border-white/10 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 mx-auto max-w-[1400px] px-4 sm:px-6">
         <p className="font-mono text-[11px] uppercase tracking-wider text-white/40">
-          © 2026 Actalink. All rights reserved.
+          © 2026 Actalink Limited. All rights reserved.
         </p>
+        <nav className="flex flex-wrap items-center gap-x-6 gap-y-2">
+          {LEGAL_NAV.map((item) => (
+            <Link
+              key={item.label}
+              to={item.to}
+              data-testid={`footer-legal-${item.label.toLowerCase().replace(/\s+/g, "-")}`}
+              className="font-mono text-[11px] uppercase tracking-wider text-white/50 hover:text-white transition-colors"
+            >
+              {item.label}
+            </Link>
+          ))}
+        </nav>
       </div>
     </footer>
   );

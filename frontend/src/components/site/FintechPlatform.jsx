@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { ArrowUpRight, Webhook, Boxes, RefreshCw, Sparkles } from "lucide-react";
-import { Reveal } from "./Motion";
+import { Reveal, SectionHeader } from "./Motion";
 import { DEV_FEATURES, CALENDAR_LINK, DOCS_LINK } from "./data";
 
 const ICONS = { "API-first design": Boxes, "Live webhooks": Webhook, "Auto-reconcile": RefreshCw, "Gasless UX": Sparkles };
@@ -26,13 +26,11 @@ export default function Developers() {
       <div className="pointer-events-none absolute top-0 right-0 h-[500px] w-[500px] rounded-full bg-[#5451df]/12 blur-[130px]" />
 
       <div className="relative z-10 mx-auto max-w-[1400px] px-4 sm:px-6">
+        <SectionHeader title="Developers" dark />
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-14 lg:gap-20 items-center">
           <div>
             <Reveal>
-              <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#5451df]">
-                / Developers
-              </span>
-              <h2 className="mt-4 font-display font-bold leading-[1] tracking-tight text-[clamp(2rem,5vw,3.75rem)]">
+              <h2 className="font-display font-bold leading-[1] tracking-tight text-[clamp(2rem,5vw,3.75rem)]">
                 Built for
                 <br />
                 <span className="text-[#5451df]">developers.</span>

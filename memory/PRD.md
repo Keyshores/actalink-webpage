@@ -49,3 +49,9 @@ Editorial Fintech / Swiss Brutalist. Light off-white base (#F9F9F8), coral accen
 - Rebuilt CheckoutWidget as fully code-rendered screens (no static images): indigo #5451df theme, actalink logo in each screen header, centered "actalink · Terms · Service" footer. 5 steps, 6s each.
 - Redesigned Products into an editorial layout (influence from user reference): "Products" title + tab nav (Merchants/Fintech/Consumers), giant segment display labels, numbered editorial list for Merchants with colored status text, 2-col bullet lists + text-link CTAs (Contact for Access / Read the Docs / Sign Up Now) for Fintech & Consumers (Bexo Banking On-Chain).
 - Launch Actalink still → https://app.acta.link (awaiting confirmation).
+
+## Iteration 5 (2026-07-31)
+- Checkout widget fully rebuilt as code-rendered, high-fidelity 2-column checkout (ACME Group + payment panel) matching the real layout — 100% indigo #5451df (no orange), actalink logo in screen header, centered "actalink · Terms · Service" footer. 5 steps, 6s each.
+- Added reusable SectionHeader (bold title + full-width divider) applied to Pricing, Compare, Networks, Developers (dark variant), Blog — matching the Products header style.
+- Footer: removed giant actalink wordmark; added About Us / Terms / Privacy legal nav + real social handles (x.com/actalinkhq, linkedin/actalink, youtube/@actalink).
+- Added react-router routes: /about-us, /terms, /privacy rendered via LegalPage from legalContent.js (content sourced from acta.link). Header logo now routes home.

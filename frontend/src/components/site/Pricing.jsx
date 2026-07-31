@@ -1,29 +1,17 @@
 import { ArrowUpRight, Check } from "lucide-react";
-import { Reveal } from "./Motion";
+import { Reveal, SectionHeader } from "./Motion";
 import { PRICING, PRICING_FREE, CALENDAR_LINK, LAUNCH_APP_LINK } from "./data";
 
 export default function Pricing() {
   return (
     <section id="pricing" data-testid="pricing-section" className="py-24 sm:py-32 lg:py-40">
       <div className="mx-auto max-w-[1400px] px-4 sm:px-6">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:items-end mb-14 sm:mb-20">
-          <Reveal className="lg:col-span-7">
-            <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#5451df]">
-              / Pricing
-            </span>
-            <h2 className="mt-4 font-display font-bold leading-[0.98] tracking-tight text-[clamp(2rem,5vw,3.75rem)]">
-              Simple, usage-based
-              <br />
-              <span className="text-[#5451df]">pricing.</span>
-            </h2>
-          </Reveal>
-          <Reveal delay={0.1} className="lg:col-span-5">
-            <p className="text-base sm:text-lg leading-relaxed text-[#595959]">
-              No monthly platform fees. No setup cost. You only pay a small
-              percentage on successful payments.
-            </p>
-          </Reveal>
-        </div>
+        <SectionHeader title="Pricing">
+          <p className="text-sm sm:text-base leading-relaxed text-[#595959] sm:max-w-md">
+            No monthly platform fees. No setup cost. You only pay a small
+            percentage on successful payments.
+          </p>
+        </SectionHeader>
 
         {/* Bento */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5">

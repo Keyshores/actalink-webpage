@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Activity, Gauge, Globe } from "lucide-react";
-import { Reveal } from "./Motion";
+import { Reveal, SectionHeader } from "./Motion";
 import { NETWORKS } from "./data";
 
 const STATS = [
@@ -13,25 +13,13 @@ export default function Networks() {
   return (
     <section id="networks" data-testid="networks-section" className="py-24 sm:py-32 lg:py-40">
       <div className="mx-auto max-w-[1400px] px-4 sm:px-6">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:items-end mb-14 sm:mb-20">
-          <Reveal className="lg:col-span-7">
-            <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#5451df]">
-              / Networks
-            </span>
-            <h2 className="mt-4 font-display font-bold leading-[0.98] tracking-tight text-[clamp(2rem,5vw,3.75rem)]">
-              One integration.
-              <br />
-              <span className="text-[#5451df]">Every major chain.</span>
-            </h2>
-          </Reveal>
-          <Reveal delay={0.1} className="lg:col-span-5">
-            <p className="text-base sm:text-lg leading-relaxed text-[#595959]">
-              Accept and settle stablecoins across L1s and L2s with a single,
-              predictable API. We handle the on-chain complexity so you don&apos;t
-              have to.
-            </p>
-          </Reveal>
-        </div>
+        <SectionHeader title="Networks">
+          <p className="text-sm sm:text-base leading-relaxed text-[#595959] sm:max-w-md">
+            Accept and settle stablecoins across L1s and L2s with a single,
+            predictable API. We handle the on-chain complexity so you don&apos;t
+            have to.
+          </p>
+        </SectionHeader>
 
         {/* Networks grid */}
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-px bg-black/10 border border-black/10 rounded-2xl overflow-hidden">

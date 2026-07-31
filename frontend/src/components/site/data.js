@@ -171,7 +171,13 @@ export const DEV_FEATURES = [
 ];
 
 export const SOCIALS = [
-  { label: "X", href: "https://x.com/actalink" },
-  { label: "LinkedIn", href: "https://www.linkedin.com/company/actalink" },
-  { label: "YouTube", href: "https://youtube.com/@actalink" },
+  { label: "X", href: "https://x.com/actalinkhq" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/company/actalink/" },
+  { label: "YouTube", href: "https://www.youtube.com/@actalink" },
+];
+
+export const LEGAL_NAV = [
+  { label: "About Us", to: "/about-us" },
+  { label: "Terms", to: "/terms" },
+  { label: "Privacy", to: "/privacy" },
 ];
