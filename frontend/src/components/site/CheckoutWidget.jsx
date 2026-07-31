@@ -58,10 +58,7 @@ export default function CheckoutWidget() {
                 </span>
               </span>
               {isActive && (
-                <motion.span
-                  layoutId="widget-progress"
-                  className="absolute bottom-0 left-4 right-4 h-0.5 rounded-full bg-[#5451df]/30 overflow-hidden"
-                >
+                <span className="absolute bottom-0 left-4 right-4 h-0.5 overflow-hidden rounded-full bg-[#5451df]/30">
                   <motion.span
                     key={active}
                     initial={{ scaleX: 0 }}
@@ -70,7 +67,7 @@ export default function CheckoutWidget() {
                     style={{ transformOrigin: "left" }}
                     className="block h-full bg-[#5451df]"
                   />
-                </motion.span>
+                </span>
               )}
             </button>
           );

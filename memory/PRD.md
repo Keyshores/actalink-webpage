@@ -44,3 +44,8 @@ Editorial Fintech / Swiss Brutalist. Light off-white base (#F9F9F8), coral accen
 - Checkout widget step duration set to 10s each.
 - Header CTAs now show logos: Bexo logo (Consumer) + Actalink logo (Merchants & Fintech).
 - Launch Actalink URL set to https://app.acta.link (ASSUMPTION — confirm real app URL). New assets: bexo-logo.png.
+
+## Iteration 4 (2026-07-31)
+- Rebuilt CheckoutWidget as fully code-rendered screens (no static images): indigo #5451df theme, actalink logo in each screen header, centered "actalink · Terms · Service" footer. 5 steps, 6s each.
+- Redesigned Products into an editorial layout (influence from user reference): "Products" title + tab nav (Merchants/Fintech/Consumers), giant segment display labels, numbered editorial list for Merchants with colored status text, 2-col bullet lists + text-link CTAs (Contact for Access / Read the Docs / Sign Up Now) for Fintech & Consumers (Bexo Banking On-Chain).
+- Launch Actalink still → https://app.acta.link (awaiting confirmation).

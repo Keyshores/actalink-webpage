@@ -96,13 +96,13 @@ export const FINTECH_PRODUCT = {
 };
 
 export const CONSUMER_PRODUCT = {
-  title: "Bexo — Banking On-Chain",
+  title: "Banking On-Chain",
   tagline: "Track and manage payments with self custody",
-  desc: "Bexo is the consumer wallet on the Actalink network. Send, receive and manage stablecoin payments from a single self-custodial app — you always hold your keys.",
+  desc: "The global stablecoin payments app. Send money worldwide, pay merchants, receive salaries and keep full control of your assets — track and manage every payment with full self-custody on Bexo.",
   features: [
     "Self-custodial — your keys, your funds",
-    "Track incoming & outgoing payments live",
-    "Multi-chain stablecoin balances in one place",
+    "Send & receive worldwide in seconds",
+    "Receive salaries in stablecoins",
     "Pay any Actalink merchant in a tap",
   ],
 };
