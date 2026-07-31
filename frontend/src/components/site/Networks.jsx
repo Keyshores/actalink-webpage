@@ -16,12 +16,12 @@ export default function Networks() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:items-end mb-14 sm:mb-20">
           <Reveal className="lg:col-span-7">
             <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#ff5a36]">
-              / Networks &amp; Developers
+              / Networks
             </span>
-            <h2 className="mt-4 font-display font-semibold leading-[0.98] tracking-tight text-[clamp(2rem,5vw,3.75rem)]">
+            <h2 className="mt-4 font-display font-bold leading-[0.98] tracking-tight text-[clamp(2rem,5vw,3.75rem)]">
               One integration.
               <br />
-              <span className="italic">Every major chain.</span>
+              <span className="text-[#ff5a36]">Every major chain.</span>
             </h2>
           </Reveal>
           <Reveal delay={0.1} className="lg:col-span-5">

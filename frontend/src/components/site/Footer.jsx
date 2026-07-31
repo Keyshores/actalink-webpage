@@ -14,10 +14,10 @@ export default function Footer() {
           <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#ff5a36]">
             / Start accepting stablecoins
           </span>
-          <h2 className="mt-6 font-display font-semibold leading-[0.95] tracking-tight text-[clamp(2.4rem,7vw,5.5rem)]">
+          <h2 className="mt-6 font-display font-extrabold leading-[0.95] tracking-tight text-[clamp(2.4rem,7vw,5.5rem)]">
             Grow your business
             <br />
-            <span className="italic text-white/60">&amp; your revenue.</span>
+            <span className="text-[#ff5a36]">&amp; your revenue.</span>
           </h2>
           <p className="mx-auto mt-6 max-w-xl text-base sm:text-lg text-white/60">
             Join thousands of teams using Actapay to accept crypto payments at

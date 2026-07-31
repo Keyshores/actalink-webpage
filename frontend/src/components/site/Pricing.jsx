@@ -11,10 +11,10 @@ export default function Pricing() {
             <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#ff5a36]">
               / Pricing
             </span>
-            <h2 className="mt-4 font-display font-semibold leading-[0.98] tracking-tight text-[clamp(2rem,5vw,3.75rem)]">
+            <h2 className="mt-4 font-display font-bold leading-[0.98] tracking-tight text-[clamp(2rem,5vw,3.75rem)]">
               Simple, usage-based
               <br />
-              <span className="italic">pricing.</span>
+              <span className="text-[#ff5a36]">pricing.</span>
             </h2>
           </Reveal>
           <Reveal delay={0.1} className="lg:col-span-5">

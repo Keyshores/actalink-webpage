@@ -21,8 +21,8 @@ export default function Compare() {
           <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#ff5a36]">
             / Compare
           </span>
-          <h2 className="mt-4 font-display font-semibold leading-[0.98] tracking-tight text-[clamp(2rem,5vw,3.75rem)]">
-            Why teams switch <span className="italic">to Actapay.</span>
+          <h2 className="mt-4 font-display font-bold leading-[0.98] tracking-tight text-[clamp(2rem,5vw,3.75rem)]">
+            Why teams switch <span className="text-[#ff5a36]">to Actapay.</span>
           </h2>
           <p className="mt-5 text-base sm:text-lg leading-relaxed text-[#595959]">
             Stablecoin rails against legacy card processors and generic crypto

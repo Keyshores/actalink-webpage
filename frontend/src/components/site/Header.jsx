@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, ArrowUpRight } from "lucide-react";
-import { NAV, ASSETS, LAUNCH_APP_LINK } from "./data";
+import { NAV, ASSETS, LAUNCH_APP_LINK, LAUNCH_BEXO_LINK } from "./data";
 
 export default function Header() {
   const [scrolled, setScrolled] = useState(false);
@@ -38,13 +38,13 @@ export default function Header() {
             <img src={ASSETS.logoImg} alt="Actapay" className="h-6 sm:h-7 w-auto" />
           </a>
 
-          <nav className="hidden lg:flex items-center gap-9">
+          <nav className="hidden lg:flex items-center gap-7">
             {NAV.map((item) => (
               <a
                 key={item.label}
                 href={item.href}
                 data-testid={`nav-${item.label.toLowerCase().replace(/[^a-z]+/g, "-").replace(/-+$/, "")}`}
-                className="group relative text-[13px] font-medium tracking-tight text-[#0c0c0c]/80 hover:text-[#0c0c0c] transition-colors"
+                className="group relative text-[13px] font-semibold tracking-tight text-[#0c0c0c]/70 hover:text-[#0c0c0c] transition-colors"
               >
                 {item.label}
                 <span className="absolute -bottom-1 left-0 h-px w-0 bg-[#ff5a36] transition-all duration-300 group-hover:w-full" />
@@ -54,12 +54,25 @@ export default function Header() {
 
           <div className="flex items-center gap-2">
             <a
-              href={LAUNCH_APP_LINK}
-              data-testid="header-launch-app-btn"
-              className="group hidden sm:inline-flex items-center gap-1.5 rounded-full bg-[#0c0c0c] px-5 py-3 text-[13px] font-semibold text-white transition-all duration-300 hover:bg-[#ff5a36] active:scale-95"
+              href={LAUNCH_BEXO_LINK}
+              target="_blank"
+              rel="noopener noreferrer"
+              data-testid="header-launch-bexo-btn"
+              className="group hidden md:flex flex-col items-start rounded-2xl border border-black/15 bg-white/70 px-4 py-1.5 leading-tight backdrop-blur transition-all duration-300 hover:border-[#0c0c0c] active:scale-95"
             >
-              Launch App
-              <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+              <span className="text-[13px] font-bold text-[#0c0c0c]">Launch Bexo</span>
+              <span className="text-[10px] font-medium text-[#595959]">Consumer</span>
+            </a>
+            <a
+              href={LAUNCH_APP_LINK}
+              data-testid="header-launch-actapay-btn"
+              className="group hidden sm:flex flex-col items-start rounded-2xl bg-[#0c0c0c] px-4 py-1.5 leading-tight transition-all duration-300 hover:bg-[#ff5a36] active:scale-95"
+            >
+              <span className="flex items-center gap-1 text-[13px] font-bold text-white">
+                Launch Actapay
+                <ArrowUpRight className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+              </span>
+              <span className="text-[10px] font-medium text-white/60">Merchants &amp; Fintech</span>
             </a>
             <button
               data-testid="mobile-menu-toggle"
@@ -94,9 +107,20 @@ export default function Header() {
               ))}
               <a
                 href={LAUNCH_APP_LINK}
-                className="mt-2 flex items-center justify-center gap-1.5 rounded-full bg-[#0c0c0c] px-5 py-3.5 text-sm font-semibold text-white"
+                onClick={() => setOpen(false)}
+                data-testid="mobile-launch-actapay-btn"
+                className="mt-2 flex items-center justify-center gap-1.5 rounded-full bg-[#0c0c0c] px-5 py-3.5 text-sm font-bold text-white"
               >
-                Launch App <ArrowUpRight className="h-4 w-4" />
+                Launch Actapay · Merchants &amp; Fintech <ArrowUpRight className="h-4 w-4" />
+              </a>
+              <a
+                href={LAUNCH_BEXO_LINK}
+                target="_blank"
+                rel="noopener noreferrer"
+                data-testid="mobile-launch-bexo-btn"
+                className="mt-2 flex items-center justify-center gap-1.5 rounded-full border border-black/15 px-5 py-3.5 text-sm font-bold text-[#0c0c0c]"
+              >
+                Launch Bexo · Consumer
               </a>
             </motion.nav>
           )}

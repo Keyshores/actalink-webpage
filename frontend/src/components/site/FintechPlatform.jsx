@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { ArrowUpRight, Webhook, Boxes, RefreshCw, Sparkles } from "lucide-react";
 import { Reveal } from "./Motion";
-import { DEV_FEATURES, CALENDAR_LINK } from "./data";
+import { DEV_FEATURES, CALENDAR_LINK, DOCS_LINK } from "./data";
 
 const ICONS = { "API-first design": Boxes, "Live webhooks": Webhook, "Auto-reconcile": RefreshCw, "Gasless UX": Sparkles };
 
@@ -16,10 +16,11 @@ const link = await actapay.paylinks.create({
 
 // → https://checkout.acta.link/paylink_juMcS0Gf...`;
 
-export default function FintechPlatform() {
+export default function Developers() {
   return (
     <section
-      data-testid="fintech-section"
+      id="developers"
+      data-testid="developers-section"
       className="grain relative bg-[#0c0c0c] text-white py-24 sm:py-32 lg:py-40 overflow-hidden"
     >
       <div className="pointer-events-none absolute top-0 right-0 h-[500px] w-[500px] rounded-full bg-[#ff5a36]/12 blur-[130px]" />
@@ -29,17 +30,17 @@ export default function FintechPlatform() {
           <div>
             <Reveal>
               <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#ff5a36]">
-                / Fintech Platform
+                / Developers
               </span>
-              <h2 className="mt-4 font-display font-semibold leading-[0.98] tracking-tight text-[clamp(2rem,5vw,3.75rem)]">
-                Payment Links,
+              <h2 className="mt-4 font-display font-bold leading-[1] tracking-tight text-[clamp(2rem,5vw,3.75rem)]">
+                Built for
                 <br />
-                <span className="italic text-white/70">as an API.</span>
+                <span className="text-[#ff5a36]">developers.</span>
               </h2>
               <p className="mt-6 max-w-lg text-base sm:text-lg leading-relaxed text-white/60">
-                Embed Actapay Paylinks into your fintech app or neobank. Enable
-                your users to issue payment links and receive payments directly
-                inside your product. Integrate in hours. Grow revenue.
+                An API-first payment stack with clean endpoints, live webhooks
+                and gasless settlement. Integrate Actapay products in hours —
+                everything you need is in the docs.
               </p>
             </Reveal>
 
@@ -62,18 +63,29 @@ export default function FintechPlatform() {
             </div>
 
             <Reveal delay={0.15}>
-              <a
-                href={CALENDAR_LINK}
-                target="_blank"
-                rel="noopener noreferrer"
-                data-testid="fintech-contact-btn"
-                className="group mt-10 inline-flex items-center gap-2 rounded-full bg-[#ff5a36] px-7 py-4 text-sm font-semibold text-white transition-all duration-300 hover:bg-[#e04829] active:scale-95"
-              >
-                Contact for SDK access
-                <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-              </a>
+              <div className="mt-10 flex flex-wrap gap-3">
+                <a
+                  href={DOCS_LINK}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-testid="developers-docs-btn"
+                  className="group inline-flex items-center gap-2 rounded-full bg-[#ff5a36] px-7 py-4 text-sm font-bold text-white transition-all duration-300 hover:bg-[#e04829] active:scale-95"
+                >
+                  Read the docs
+                  <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                </a>
+                <a
+                  href={CALENDAR_LINK}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-testid="developers-contact-btn"
+                  className="inline-flex items-center gap-2 rounded-full border border-white/20 px-7 py-4 text-sm font-bold text-white transition-all duration-300 hover:border-white active:scale-95"
+                >
+                  Talk to us
+                </a>
+              </div>
               <p className="mt-4 font-mono text-[11px] uppercase tracking-wider text-white/40">
-                Onboarding fee + monthly subscription · custom pricing
+                docs.acta.link · REST API, SDKs & webhooks
               </p>
             </Reveal>
           </div>

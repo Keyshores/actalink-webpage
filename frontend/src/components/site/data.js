@@ -1,17 +1,58 @@
 // Central content for the Actapay landing page
 import checkoutImg from "@/assets/checkout-screenshot.webp";
 import logoImg from "@/assets/actapay-logo.webp";
+import step1 from "@/assets/step1-choose-plan.webp";
+import step2 from "@/assets/step2-card.webp";
+import step3 from "@/assets/step3-connect-wallet.webp";
+import step4 from "@/assets/step4-wallet-email.webp";
+import step5 from "@/assets/step5-processing.webp";
 
 export const ASSETS = { checkoutImg, logoImg };
 
+export const WIDGET_STEPS = [
+  {
+    n: "01",
+    label: "Choose a plan",
+    caption: "One-time or monthly subscription — pay with stablecoins.",
+    img: step1,
+  },
+  {
+    n: "02",
+    label: "Or pay by card",
+    caption: "One-time card payments powered by Stripe.",
+    img: step2,
+  },
+  {
+    n: "03",
+    label: "Connect wallet",
+    caption: "MetaMask, WalletConnect and 540+ wallets.",
+    img: step3,
+  },
+  {
+    n: "04",
+    label: "Confirm & email",
+    caption: "Wallet connected — add an email for the receipt.",
+    img: step4,
+  },
+  {
+    n: "05",
+    label: "Processing",
+    caption: "On-chain settlement confirmed in realtime.",
+    img: step5,
+  },
+];
+
 export const CALENDAR_LINK = "https://calendar.app.google/NvQrVE19iJybn93J8";
 export const LAUNCH_APP_LINK = "#";
+export const LAUNCH_BEXO_LINK = "https://bexowallet.com/";
+export const DOCS_LINK = "https://docs.acta.link";
 
 export const NAV = [
   { label: "Products", href: "#products" },
   { label: "Pricing", href: "#pricing" },
   { label: "Compare", href: "#compare" },
-  { label: "Networks & Developers", href: "#networks" },
+  { label: "Networks", href: "#networks" },
+  { label: "Developers", href: "#developers" },
 ];
 
 export const MERCHANT_PRODUCTS = [
@@ -44,6 +85,13 @@ export const MERCHANT_PRODUCTS = [
     tone: "q4",
   },
 ];
+
+export const FINTECH_PRODUCT = {
+  index: "01",
+  title: "Payment Links, as an API",
+  desc: "Embed Actapay Paylinks into your fintech app or neobank. Enable your users to issue and receive payments directly inside your product. Integrate in hours. Grow revenue.",
+  status: "For Fintechs",
+};
 
 export const PRICING = [
   { name: "Payment Links", fee: "0.2%", note: "Per successful payment" },

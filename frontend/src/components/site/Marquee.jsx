@@ -10,10 +10,10 @@ export default function Marquee() {
       <div className="flex w-max animate-marquee whitespace-nowrap will-change-transform">
         {row.map((item, i) => (
           <div key={i} className="flex items-center">
-            <span className="font-display italic text-4xl sm:text-6xl font-medium text-white px-8">
+            <span className="font-display text-3xl sm:text-5xl font-bold text-white px-8">
               {item}
             </span>
-            <span className="font-display text-4xl sm:text-6xl text-outline-orange px-2 select-none">
+            <span className="font-display text-3xl sm:text-5xl text-outline-orange px-2 select-none">
               &mdash;
             </span>
           </div>

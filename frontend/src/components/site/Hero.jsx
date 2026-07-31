@@ -1,6 +1,6 @@
-import { useRef, useState } from "react";
-import { motion, useScroll, useTransform } from "framer-motion";
-import { ArrowUpRight, Play, ShieldCheck, Zap } from "lucide-react";
+import { useState } from "react";
+import { motion } from "framer-motion";
+import { ArrowUpRight, Play } from "lucide-react";
 import {
   Dialog,
   DialogContent,
@@ -9,24 +9,16 @@ import {
   DialogTrigger,
 } from "@/components/ui/dialog";
 import { MaskedLines } from "./Motion";
-import { ASSETS, LAUNCH_APP_LINK, NETWORKS, CALENDAR_LINK } from "./data";
+import CheckoutWidget from "./CheckoutWidget";
+import { LAUNCH_APP_LINK, NETWORKS, CALENDAR_LINK } from "./data";
 
 const EASE = [0.16, 1, 0.3, 1];
 
 export default function Hero() {
-  const ref = useRef(null);
   const [demoOpen, setDemoOpen] = useState(false);
-  const { scrollYProgress } = useScroll({
-    target: ref,
-    offset: ["start start", "end start"],
-  });
-  const imgY = useTransform(scrollYProgress, [0, 1], [0, -120]);
-  const imgScale = useTransform(scrollYProgress, [0, 1], [1, 1.06]);
-  const imgRotate = useTransform(scrollYProgress, [0, 1], [0, -2]);
 
   return (
     <section
-      ref={ref}
       id="top"
       data-testid="hero-section"
       className="relative overflow-hidden pt-36 sm:pt-44 lg:pt-52 pb-16 sm:pb-24"
@@ -36,24 +28,8 @@ export default function Hero() {
       <div className="pointer-events-none absolute top-40 -left-40 h-[420px] w-[420px] rounded-full bg-[#ff5a36]/5 blur-[120px]" />
 
       <div className="relative z-10 mx-auto max-w-[1400px] px-4 sm:px-6">
-        {/* overline */}
-        <motion.div
-          initial={{ opacity: 0, y: 12 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, ease: EASE }}
-          className="mb-7 flex items-center gap-3"
-        >
-          <span className="inline-flex items-center gap-2 rounded-full border border-black/10 bg-white/60 px-3.5 py-1.5 font-mono text-[11px] uppercase tracking-[0.18em] text-[#0c0c0c]/70 backdrop-blur">
-            <span className="relative flex h-1.5 w-1.5">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#ff5a36] opacity-75" />
-              <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-[#ff5a36]" />
-            </span>
-            Stablecoin payment infrastructure
-          </span>
-        </motion.div>
-
         {/* headline */}
-        <h1 className="font-display font-semibold leading-[0.92] tracking-tight text-[#0c0c0c] text-[clamp(2.6rem,8vw,6.4rem)]">
+        <h1 className="font-display font-extrabold leading-[0.92] tracking-tight text-[#0c0c0c] text-[clamp(2.6rem,8vw,6.4rem)]">
           <MaskedLines lines={["Accept stablecoins.", "Settle instantly."]} />
         </h1>
 
@@ -125,56 +101,14 @@ export default function Hero() {
           </motion.div>
         </div>
 
-        {/* Floating product screenshot with parallax */}
+        {/* Live checkout flow widget */}
         <motion.div
           initial={{ opacity: 0, y: 60 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1.1, ease: EASE, delay: 0.75 }}
           className="relative mt-16 sm:mt-20"
         >
-          <div className="pointer-events-none absolute inset-x-8 -top-6 bottom-0 rounded-[2rem] bg-[#ff5a36]/8 blur-3xl" />
-          <motion.div
-            style={{ y: imgY, scale: imgScale, rotate: imgRotate }}
-            className="relative rounded-[1.6rem] border border-black/10 bg-white p-1.5 sm:p-2 acta-shadow"
-          >
-            <div className="absolute left-4 top-4 z-10 flex gap-1.5">
-              <span className="h-2.5 w-2.5 rounded-full bg-[#ff5a36]" />
-              <span className="h-2.5 w-2.5 rounded-full bg-black/15" />
-              <span className="h-2.5 w-2.5 rounded-full bg-black/15" />
-            </div>
-            <img
-              src={ASSETS.checkoutImg}
-              alt="Actapay checkout interface"
-              className="w-full rounded-[1.2rem] object-cover"
-              loading="eager"
-            />
-          </motion.div>
-
-          {/* floating stat chips */}
-          <motion.div
-            initial={{ opacity: 0, scale: 0.9 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.6, delay: 1.15 }}
-            className="absolute -left-2 sm:left-6 bottom-8 hidden sm:flex items-center gap-2.5 rounded-2xl border border-black/10 bg-white/90 px-4 py-3 backdrop-blur acta-shadow"
-          >
-            <Zap className="h-4 w-4 text-[#ff5a36]" />
-            <div className="leading-tight">
-              <p className="font-mono text-[11px] uppercase tracking-wider text-[#595959]">Settlement</p>
-              <p className="text-sm font-bold">Realtime</p>
-            </div>
-          </motion.div>
-          <motion.div
-            initial={{ opacity: 0, scale: 0.9 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.6, delay: 1.3 }}
-            className="absolute -right-2 sm:right-6 top-8 hidden sm:flex items-center gap-2.5 rounded-2xl border border-black/10 bg-white/90 px-4 py-3 backdrop-blur acta-shadow"
-          >
-            <ShieldCheck className="h-4 w-4 text-[#ff5a36]" />
-            <div className="leading-tight">
-              <p className="font-mono text-[11px] uppercase tracking-wider text-[#595959]">Uptime</p>
-              <p className="text-sm font-bold">99.99%</p>
-            </div>
-          </motion.div>
+          <CheckoutWidget />
         </motion.div>
 
         {/* trusted networks strip */}

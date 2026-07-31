@@ -27,3 +27,12 @@ Editorial Fintech / Swiss Brutalist. Light off-white base (#F9F9F8), coral accen
 - P1: Embed real demo video in Watch Demo modal
 - P2: FAQ / testimonials / logos strip
 - P2: Blog / docs pages, SEO meta + OG images
+
+## Iteration 2 (2026-07-31) — Revolut-style redesign
+- Switched fonts to Plus Jakarta Sans (headings) + Manrope (body); removed Playfair/italics for a clean, clear look. Reduced grain.
+- Removed hero overline "Stablecoin payment infrastructure".
+- Hero screenshot replaced with auto-rotating CheckoutWidget (5 steps: choose plan → pay by card → connect wallet → wallet connected & email → processing) using real product screenshots + clickable stepper.
+- Header now has two CTAs: "Launch Actapay" (Merchants & Fintech, #) and "Launch Bexo" (Consumer → bexowallet.com).
+- Products restructured into two clearly-labelled segments: "For Merchants" (4 solutions) + "For Fintechs" (1 solution: Payment Links API) with docs/contact CTAs.
+- Split Networks & Developers into separate sections. New Developers section (#developers) with code sample + CTA to docs.acta.link.
+- Nav: Products, Pricing, Compare, Networks, Developers. New assets: step1-5 webp in src/assets.

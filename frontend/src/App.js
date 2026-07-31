@@ -5,7 +5,7 @@ import Header from "@/components/site/Header";
 import Hero from "@/components/site/Hero";
 import Marquee from "@/components/site/Marquee";
 import Products from "@/components/site/Products";
-import FintechPlatform from "@/components/site/FintechPlatform";
+import Developers from "@/components/site/FintechPlatform";
 import Compare from "@/components/site/Compare";
 import Pricing from "@/components/site/Pricing";
 import Networks from "@/components/site/Networks";
@@ -54,10 +54,10 @@ function App() {
         <Hero />
         <Marquee />
         <Products />
-        <FintechPlatform />
-        <Compare />
         <Pricing />
+        <Compare />
         <Networks />
+        <Developers />
       </main>
       <Footer />
     </div>

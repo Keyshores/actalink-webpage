@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
-import { ArrowUpRight, Link2, ShoppingCart, ScanLine, FileText } from "lucide-react";
+import { ArrowUpRight, Link2, ShoppingCart, ScanLine, FileText, Code2, Check } from "lucide-react";
 import { Reveal } from "./Motion";
-import { MERCHANT_PRODUCTS } from "./data";
+import { MERCHANT_PRODUCTS, FINTECH_PRODUCT, DOCS_LINK, CALENDAR_LINK } from "./data";
 
 const ICONS = [Link2, ShoppingCart, ScanLine, FileText];
 
@@ -19,24 +19,30 @@ export default function Products() {
       className="relative py-24 sm:py-32 lg:py-40"
     >
       <div className="mx-auto max-w-[1400px] px-4 sm:px-6">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:items-end mb-16 sm:mb-20">
-          <Reveal className="lg:col-span-7">
-            <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#ff5a36]">
-              / Products
-            </span>
-            <h2 className="mt-4 font-display font-semibold leading-[0.98] tracking-tight text-[#0c0c0c] text-[clamp(2rem,5vw,3.75rem)]">
-              The Merchant Platform,
-              <br />
-              <span className="italic">in four chapters.</span>
-            </h2>
-          </Reveal>
-          <Reveal delay={0.1} className="lg:col-span-5">
-            <p className="text-base sm:text-lg leading-relaxed text-[#595959]">
-              Pre-built checkouts and shareable URLs for instant crypto
-              collection. Ship one integration and grow into every payment flow
-              your business needs.
-            </p>
-          </Reveal>
+        <Reveal className="max-w-3xl mb-12 sm:mb-16">
+          <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#ff5a36]">
+            / Products
+          </span>
+          <h2 className="mt-4 font-display font-bold leading-[1] tracking-tight text-[#0c0c0c] text-[clamp(2rem,5vw,3.75rem)]">
+            Two platforms.
+            <br />
+            <span className="text-[#ff5a36]">One infrastructure.</span>
+          </h2>
+          <p className="mt-5 text-base sm:text-lg leading-relaxed text-[#595959]">
+            Actapay serves two segments.{" "}
+            <strong className="font-bold text-[#0c0c0c]">Merchants</strong> get four
+            ready-made ways to accept stablecoins.{" "}
+            <strong className="font-bold text-[#0c0c0c]">Fintechs</strong> get our
+            payment links as an embeddable API. Same rails, one integration.
+          </p>
+        </Reveal>
+
+        {/* Segment: Merchants */}
+        <div className="mb-6 flex items-center gap-3">
+          <span className="inline-flex items-center rounded-full bg-[#0c0c0c] px-3.5 py-1.5 text-xs font-bold text-white">
+            For Merchants
+          </span>
+          <span className="text-sm font-medium text-[#595959]">4 ways to get paid</span>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 border-t border-l border-black/10">
@@ -72,7 +78,7 @@ export default function Products() {
                     </span>
                   </div>
 
-                  <h3 className="mt-5 font-display text-2xl sm:text-[1.7rem] font-semibold tracking-tight leading-snug">
+                  <h3 className="mt-5 font-display text-2xl sm:text-[1.7rem] font-bold tracking-tight leading-snug">
                     {p.title}
                   </h3>
                   <p className="mt-3 text-sm sm:text-[0.95rem] leading-relaxed text-[#595959] max-w-md flex-1">
@@ -88,6 +94,71 @@ export default function Products() {
             );
           })}
         </div>
+
+        {/* Segment: Fintechs */}
+        <div className="mt-16 sm:mt-20 mb-6 flex items-center gap-3">
+          <span className="inline-flex items-center rounded-full bg-[#ff5a36] px-3.5 py-1.5 text-xs font-bold text-white">
+            For Fintechs
+          </span>
+          <span className="text-sm font-medium text-[#595959]">1 embeddable solution</span>
+        </div>
+
+        <Reveal
+          y={0}
+          data-testid="fintech-product-card"
+          className="relative overflow-hidden rounded-3xl border border-black/10 bg-[#0c0c0c] text-white"
+        >
+          <div className="pointer-events-none absolute -right-20 -top-20 h-72 w-72 rounded-full bg-[#ff5a36]/20 blur-3xl" />
+          <div className="relative grid grid-cols-1 lg:grid-cols-2 gap-8 p-8 sm:p-12">
+            <div>
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-white/15 px-3 py-1 font-mono text-[11px] uppercase tracking-wider text-white/70">
+                <Code2 className="h-3.5 w-3.5" /> Payment Links API / SDK
+              </span>
+              <h3 className="mt-6 font-display text-3xl sm:text-4xl font-bold tracking-tight">
+                {FINTECH_PRODUCT.title}
+              </h3>
+              <p className="mt-4 max-w-md text-sm sm:text-base leading-relaxed text-white/60">
+                {FINTECH_PRODUCT.desc}
+              </p>
+              <div className="mt-8 flex flex-wrap gap-3">
+                <a
+                  href={CALENDAR_LINK}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-testid="fintech-product-contact-btn"
+                  className="inline-flex items-center gap-2 rounded-full bg-[#ff5a36] px-6 py-3.5 text-sm font-bold text-white transition hover:bg-[#e04829] active:scale-95"
+                >
+                  Contact for access <ArrowUpRight className="h-4 w-4" />
+                </a>
+                <a
+                  href={DOCS_LINK}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-testid="fintech-product-docs-btn"
+                  className="inline-flex items-center gap-2 rounded-full border border-white/20 px-6 py-3.5 text-sm font-bold text-white transition hover:border-white active:scale-95"
+                >
+                  Read the docs
+                </a>
+              </div>
+            </div>
+            <div className="flex flex-col justify-center gap-3">
+              {[
+                "Issue payment links inside your own app",
+                "One-time & subscription billing",
+                "Webhooks + auto-reconciliation",
+                "Gasless, multi-chain settlement",
+              ].map((f) => (
+                <div
+                  key={f}
+                  className="flex items-center gap-3 rounded-2xl border border-white/10 bg-white/[0.03] px-5 py-4"
+                >
+                  <Check className="h-4 w-4 shrink-0 text-[#ff5a36]" />
+                  <span className="text-sm text-white/85">{f}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+        </Reveal>
       </div>
     </section>
   );
