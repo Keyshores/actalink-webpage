@@ -22,7 +22,7 @@ export default function Compare() {
             / Compare
           </span>
           <h2 className="mt-4 font-display font-bold leading-[0.98] tracking-tight text-[clamp(2rem,5vw,3.75rem)]">
-            Why teams switch <span className="text-[#ff5a36]">to Actapay.</span>
+            Why teams switch <span className="text-[#ff5a36]">to Actalink.</span>
           </h2>
           <p className="mt-5 text-base sm:text-lg leading-relaxed text-[#595959]">
             Stablecoin rails against legacy card processors and generic crypto
@@ -39,7 +39,7 @@ export default function Compare() {
                 </th>
                 <th className="p-5 sm:p-6 relative">
                   <span className="inline-flex flex-col">
-                    <span className="text-lg font-display font-bold text-[#ff5a36]">Actapay</span>
+                    <span className="text-lg font-display font-bold text-[#ff5a36]">Actalink</span>
                     <span className="font-mono text-[10px] uppercase tracking-wider text-[#595959]">Stablecoin rails</span>
                   </span>
                 </th>

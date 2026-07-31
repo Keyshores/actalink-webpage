@@ -6,7 +6,7 @@ import { DEV_FEATURES, CALENDAR_LINK, DOCS_LINK } from "./data";
 const ICONS = { "API-first design": Boxes, "Live webhooks": Webhook, "Auto-reconcile": RefreshCw, "Gasless UX": Sparkles };
 
 const CODE = `// Issue a payment link in one call
-const link = await actapay.paylinks.create({
+const link = await actalink.paylinks.create({
   amount: "49.00",
   currency: "USD",
   mode: "subscription",
@@ -39,7 +39,7 @@ export default function Developers() {
               </h2>
               <p className="mt-6 max-w-lg text-base sm:text-lg leading-relaxed text-white/60">
                 An API-first payment stack with clean endpoints, live webhooks
-                and gasless settlement. Integrate Actapay products in hours —
+                and gasless settlement. Integrate Actalink products in hours —
                 everything you need is in the docs.
               </p>
             </Reveal>
@@ -97,7 +97,7 @@ export default function Developers() {
                 <span className="h-3 w-3 rounded-full bg-[#ff5a36]" />
                 <span className="h-3 w-3 rounded-full bg-white/15" />
                 <span className="h-3 w-3 rounded-full bg-white/15" />
-                <span className="ml-3 font-mono text-xs text-white/40">actapay.js</span>
+                <span className="ml-3 font-mono text-xs text-white/40">actalink.js</span>
               </div>
               <pre className="overflow-x-auto p-6 font-mono text-[12.5px] leading-relaxed text-white/80">
                 <code>{CODE}</code>

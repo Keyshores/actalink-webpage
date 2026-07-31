@@ -29,7 +29,7 @@ export default function Products() {
             <span className="text-[#ff5a36]">One infrastructure.</span>
           </h2>
           <p className="mt-5 text-base sm:text-lg leading-relaxed text-[#595959]">
-            Actapay serves two segments.{" "}
+            Actalink serves two segments.{" "}
             <strong className="font-bold text-[#0c0c0c]">Merchants</strong> get four
             ready-made ways to accept stablecoins.{" "}
             <strong className="font-bold text-[#0c0c0c]">Fintechs</strong> get our

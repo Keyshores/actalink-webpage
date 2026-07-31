@@ -56,7 +56,7 @@ export default function Hero() {
               data-testid="hero-launch-btn"
               className="group inline-flex items-center gap-2 rounded-full bg-[#ff5a36] px-7 py-4 text-sm font-semibold text-white transition-all duration-300 hover:bg-[#e04829] active:scale-95 acta-shadow"
             >
-              Launch Actapay
+              Launch Actalink
               <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
             </a>
 
@@ -78,7 +78,7 @@ export default function Hero() {
               >
                 <DialogHeader className="px-6 pt-6">
                   <DialogTitle className="font-display text-2xl text-white">
-                    Actapay in action
+                    Actalink in action
                   </DialogTitle>
                 </DialogHeader>
                 <div className="relative aspect-video m-6 mt-4 flex flex-col items-center justify-center rounded-xl border border-white/10 bg-[radial-gradient(circle_at_center,#1a1a1a,#0c0c0c)]">

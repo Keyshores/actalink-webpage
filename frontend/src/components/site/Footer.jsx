@@ -20,7 +20,7 @@ export default function Footer() {
             <span className="text-[#ff5a36]">&amp; your revenue.</span>
           </h2>
           <p className="mx-auto mt-6 max-w-xl text-base sm:text-lg text-white/60">
-            Join thousands of teams using Actapay to accept crypto payments at
+            Join thousands of teams using Actalink to accept crypto payments at
             internet scale.
           </p>
           <div className="mt-10 flex flex-wrap items-center justify-center gap-3">
@@ -29,7 +29,7 @@ export default function Footer() {
               data-testid="footer-launch-btn"
               className="group inline-flex items-center gap-2 rounded-full bg-[#ff5a36] px-8 py-4 text-sm font-semibold text-white transition-all duration-300 hover:bg-[#e04829] active:scale-95"
             >
-              Launch Actapay
+              Launch Actalink
               <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
             </a>
             <a
@@ -48,7 +48,7 @@ export default function Footer() {
       {/* Links */}
       <div className="relative z-10 mx-auto max-w-[1400px] px-4 sm:px-6 border-t border-white/10 py-12 grid grid-cols-1 md:grid-cols-2 gap-8">
         <div>
-          <img src={ASSETS.logoImg} alt="Actapay" className="h-6 w-auto" style={{ filter: "invert(1)" }} />
+          <img src={ASSETS.logoImg} alt="Actalink" className="h-6 w-auto" style={{ filter: "invert(1)" }} />
           <p className="mt-4 max-w-xs text-sm text-white/50">
             Your crypto payment gateway for businesses, AI agents, SMEs and
             freelancers.
@@ -86,13 +86,13 @@ export default function Footer() {
       {/* Giant wordmark */}
       <div className="relative z-10 overflow-hidden border-t border-white/10">
         <p className="select-none text-center font-display font-bold tracking-tight text-outline-light leading-none py-6 text-[clamp(4rem,22vw,20rem)]">
-          actapay
+          actalink
         </p>
       </div>
 
       <div className="relative z-10 border-t border-white/10 py-6 text-center">
         <p className="font-mono text-[11px] uppercase tracking-wider text-white/40">
-          © 2026 Actapay. All rights reserved.
+          © 2026 Actalink. All rights reserved.
         </p>
       </div>
     </footer>

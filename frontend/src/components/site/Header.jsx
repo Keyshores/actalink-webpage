@@ -35,7 +35,7 @@ export default function Header() {
           }`}
         >
           <a href="#top" data-testid="header-logo-link" className="flex items-center shrink-0">
-            <img src={ASSETS.logoImg} alt="Actapay" className="h-6 sm:h-7 w-auto" />
+            <img src={ASSETS.logoImg} alt="Actalink" className="h-6 sm:h-7 w-auto" />
           </a>
 
           <nav className="hidden lg:flex items-center gap-7">
@@ -69,7 +69,7 @@ export default function Header() {
               className="group hidden sm:flex flex-col items-start rounded-2xl bg-[#0c0c0c] px-4 py-1.5 leading-tight transition-all duration-300 hover:bg-[#ff5a36] active:scale-95"
             >
               <span className="flex items-center gap-1 text-[13px] font-bold text-white">
-                Launch Actapay
+                Launch Actalink
                 <ArrowUpRight className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </span>
               <span className="text-[10px] font-medium text-white/60">Merchants &amp; Fintech</span>
@@ -111,7 +111,7 @@ export default function Header() {
                 data-testid="mobile-launch-actapay-btn"
                 className="mt-2 flex items-center justify-center gap-1.5 rounded-full bg-[#0c0c0c] px-5 py-3.5 text-sm font-bold text-white"
               >
-                Launch Actapay · Merchants &amp; Fintech <ArrowUpRight className="h-4 w-4" />
+                Launch Actalink · Merchants &amp; Fintech <ArrowUpRight className="h-4 w-4" />
               </a>
               <a
                 href={LAUNCH_BEXO_LINK}

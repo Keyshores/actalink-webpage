@@ -1,6 +1,6 @@
-// Central content for the Actapay landing page
+// Central content for the Actalink landing page
 import checkoutImg from "@/assets/checkout-screenshot.webp";
-import logoImg from "@/assets/actapay-logo.webp";
+import logoImg from "@/assets/actalink-logo.png";
 import step1 from "@/assets/step1-choose-plan.webp";
 import step2 from "@/assets/step2-card.webp";
 import step3 from "@/assets/step3-connect-wallet.webp";
@@ -89,7 +89,7 @@ export const MERCHANT_PRODUCTS = [
 export const FINTECH_PRODUCT = {
   index: "01",
   title: "Payment Links, as an API",
-  desc: "Embed Actapay Paylinks into your fintech app or neobank. Enable your users to issue and receive payments directly inside your product. Integrate in hours. Grow revenue.",
+  desc: "Embed Actalink Paylinks into your fintech app or neobank. Enable your users to issue and receive payments directly inside your product. Integrate in hours. Grow revenue.",
   status: "For Fintechs",
 };
 
@@ -133,7 +133,7 @@ export const DEV_FEATURES = [
 ];
 
 export const SOCIALS = [
-  { label: "X", href: "https://x.com/actapay" },
-  { label: "LinkedIn", href: "https://www.linkedin.com/company/actapay" },
+  { label: "X", href: "https://x.com/actalink" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/company/actalink" },
   { label: "YouTube", href: "https://youtube.com/@actalink" },
 ];
