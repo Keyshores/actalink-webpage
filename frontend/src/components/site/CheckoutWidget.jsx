@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Check } from "lucide-react";
 import { WIDGET_STEPS } from "./data";
 
-const DURATION = 10000;
+const DURATION = 6000;
 
 export default function CheckoutWidget() {
   const [active, setActive] = useState(0);

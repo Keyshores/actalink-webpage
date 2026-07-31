@@ -35,7 +35,7 @@ export default function Header() {
           }`}
         >
           <a href="#top" data-testid="header-logo-link" className="flex items-center shrink-0">
-            <img src={ASSETS.logoImg} alt="Actalink" className="h-6 sm:h-7 w-auto" />
+            <img src={ASSETS.logoImg} alt="Actalink" className="h-8 sm:h-10 w-auto" />
           </a>
 
           <nav className="hidden lg:flex items-center gap-7">
@@ -58,29 +58,19 @@ export default function Header() {
               target="_blank"
               rel="noopener noreferrer"
               data-testid="header-launch-bexo-btn"
-              title="Launch Bexo"
-              className="group hidden md:flex items-center gap-2.5 rounded-2xl border border-black/15 bg-white/70 px-4 py-2 backdrop-blur transition-all duration-300 hover:border-[#0c0c0c] active:scale-95"
+              className="group hidden md:inline-flex items-center rounded-full border border-black/15 bg-white/70 px-5 py-3 text-[13px] font-bold text-[#0c0c0c] backdrop-blur transition-all duration-300 hover:border-[#0c0c0c] active:scale-95"
             >
-              <img src={ASSETS.bexoLogo} alt="Bexo" className="h-3.5 w-auto" />
-              <span className="flex flex-col items-start leading-none">
-                <span className="font-mono text-[8px] uppercase tracking-[0.15em] text-[#595959]">Launch</span>
-                <span className="text-[11px] font-bold text-[#0c0c0c]">Consumer</span>
-              </span>
+              Launch Bexo
             </a>
             <a
               href={LAUNCH_APP_LINK}
               target="_blank"
               rel="noopener noreferrer"
               data-testid="header-launch-actapay-btn"
-              title="Launch Actalink"
-              className="group hidden sm:flex items-center gap-2.5 rounded-2xl bg-[#0c0c0c] px-4 py-2 transition-all duration-300 hover:bg-[#5451df] active:scale-95"
+              className="group hidden sm:inline-flex items-center gap-1.5 rounded-full bg-[#0c0c0c] px-5 py-3 text-[13px] font-bold text-white transition-all duration-300 hover:bg-[#5451df] active:scale-95"
             >
-              <img src={ASSETS.logoImg} alt="Actalink" className="h-3.5 w-auto" style={{ filter: "invert(1)" }} />
-              <span className="flex flex-col items-start leading-none">
-                <span className="font-mono text-[8px] uppercase tracking-[0.15em] text-white/50">Launch</span>
-                <span className="text-[11px] font-bold text-white">Merchants &amp; Fintech</span>
-              </span>
-              <ArrowUpRight className="h-3.5 w-3.5 text-white transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+              Launch Actalink
+              <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
             </a>
             <button
               data-testid="mobile-menu-toggle"

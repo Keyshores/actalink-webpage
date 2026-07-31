@@ -78,11 +78,16 @@ export default function Products() {
                     data-testid={`product-card-${i + 1}`}
                     className="group relative border-b border-r border-black/10 bg-[#f9f9f8] hover:bg-white transition-colors duration-500"
                   >
-                    <div className="p-8 sm:p-11 h-full flex flex-col">
-                      <div className="flex items-start justify-between">
-                        <span className="font-display text-5xl sm:text-6xl font-bold leading-none text-black/10 group-hover:text-[#5451df]/25 transition-colors duration-500">
-                          {p.index}
-                        </span>
+                    <div className="p-6 sm:p-8 h-full flex flex-col">
+                      <div className="flex items-center justify-between">
+                        <div className="flex items-center gap-3">
+                          <span className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-white border border-black/10 text-[#0c0c0c] group-hover:bg-[#0c0c0c] group-hover:text-white transition-colors duration-500">
+                            <Icon className="h-5 w-5" />
+                          </span>
+                          <span className="font-display text-3xl font-bold leading-none text-black/15 group-hover:text-[#5451df]/30 transition-colors duration-500">
+                            {p.index}
+                          </span>
+                        </div>
                         <span
                           data-testid={`product-status-${i + 1}`}
                           className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 font-mono text-[11px] uppercase tracking-wider ${badgeTone[p.tone]}`}
@@ -94,23 +99,12 @@ export default function Products() {
                         </span>
                       </div>
 
-                      <div className="mt-14 flex items-center gap-3">
-                        <span className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-white border border-black/10 text-[#0c0c0c] group-hover:bg-[#0c0c0c] group-hover:text-white transition-colors duration-500">
-                          <Icon className="h-5 w-5" />
-                        </span>
-                      </div>
-
-                      <h3 className="mt-5 font-display text-2xl sm:text-[1.7rem] font-bold tracking-tight leading-snug">
+                      <h3 className="mt-6 font-display text-xl sm:text-2xl font-bold tracking-tight leading-snug">
                         {p.title}
                       </h3>
-                      <p className="mt-3 text-sm sm:text-[0.95rem] leading-relaxed text-[#595959] max-w-md flex-1">
+                      <p className="mt-2.5 text-sm leading-relaxed text-[#595959] max-w-md">
                         {p.desc}
                       </p>
-
-                      <div className="mt-8 inline-flex items-center gap-1.5 text-sm font-semibold text-[#0c0c0c] opacity-0 group-hover:opacity-100 translate-y-1 group-hover:translate-y-0 transition-all duration-500">
-                        Learn more
-                        <ArrowUpRight className="h-4 w-4 text-[#5451df]" />
-                      </div>
                     </div>
                   </Reveal>
                 );
