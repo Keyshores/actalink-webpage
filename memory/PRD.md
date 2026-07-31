@@ -36,3 +36,11 @@ Editorial Fintech / Swiss Brutalist. Light off-white base (#F9F9F8), coral accen
 - Products restructured into two clearly-labelled segments: "For Merchants" (4 solutions) + "For Fintechs" (1 solution: Payment Links API) with docs/contact CTAs.
 - Split Networks & Developers into separate sections. New Developers section (#developers) with code sample + CTA to docs.acta.link.
 - Nav: Products, Pricing, Compare, Networks, Developers. New assets: step1-5 webp in src/assets.
+
+## Iteration 3 (2026-07-31)
+- Theme recolored from orange to indigo #5451df (hover #4640c4); HSL accent/ring updated.
+- Added Blog to header nav + new Blog section (#blog) with 3 sample posts.
+- Products converted to shadcn Tabs: For Merchants (4), For Fintechs (1 API), For Consumers (Bexo — Banking On-Chain, self-custody) with Launch Bexo CTA. Heading now "One network. Every payment."
+- Checkout widget step duration set to 10s each.
+- Header CTAs now show logos: Bexo logo (Consumer) + Actalink logo (Merchants & Fintech).
+- Launch Actalink URL set to https://app.acta.link (ASSUMPTION — confirm real app URL). New assets: bexo-logo.png.

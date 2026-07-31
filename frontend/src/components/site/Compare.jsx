@@ -18,11 +18,11 @@ export default function Compare() {
     <section id="compare" data-testid="compare-section" className="py-24 sm:py-32 lg:py-40">
       <div className="mx-auto max-w-[1400px] px-4 sm:px-6">
         <Reveal className="max-w-2xl mb-14 sm:mb-20">
-          <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#ff5a36]">
+          <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#5451df]">
             / Compare
           </span>
           <h2 className="mt-4 font-display font-bold leading-[0.98] tracking-tight text-[clamp(2rem,5vw,3.75rem)]">
-            Why teams switch <span className="text-[#ff5a36]">to Actalink.</span>
+            Why teams switch <span className="text-[#5451df]">to Actalink.</span>
           </h2>
           <p className="mt-5 text-base sm:text-lg leading-relaxed text-[#595959]">
             Stablecoin rails against legacy card processors and generic crypto
@@ -39,7 +39,7 @@ export default function Compare() {
                 </th>
                 <th className="p-5 sm:p-6 relative">
                   <span className="inline-flex flex-col">
-                    <span className="text-lg font-display font-bold text-[#ff5a36]">Actalink</span>
+                    <span className="text-lg font-display font-bold text-[#5451df]">Actalink</span>
                     <span className="font-mono text-[10px] uppercase tracking-wider text-[#595959]">Stablecoin rails</span>
                   </span>
                 </th>
@@ -66,7 +66,7 @@ export default function Compare() {
                   <td className="p-5 sm:p-6 text-sm font-medium text-[#0c0c0c]">{row.feature}</td>
                   <td className="p-5 sm:p-6 text-sm font-semibold text-[#0c0c0c]">
                     <span className="inline-flex items-center gap-1.5">
-                      <Check className="h-4 w-4 text-[#ff5a36]" />
+                      <Check className="h-4 w-4 text-[#5451df]" />
                       {row.acta}
                     </span>
                   </td>

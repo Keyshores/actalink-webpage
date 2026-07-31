@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Check } from "lucide-react";
 import { WIDGET_STEPS } from "./data";
 
-const DURATION = 3200;
+const DURATION = 10000;
 
 export default function CheckoutWidget() {
   const [active, setActive] = useState(0);
@@ -34,14 +34,14 @@ export default function CheckoutWidget() {
               onClick={() => setActive(i)}
               className={`group relative flex shrink-0 items-center gap-3.5 rounded-2xl border px-4 py-3.5 text-left transition-all duration-300 ${
                 isActive
-                  ? "border-[#ff5a36]/40 bg-white acta-shadow"
+                  ? "border-[#5451df]/40 bg-white acta-shadow"
                   : "border-black/5 bg-white/50 hover:bg-white"
               }`}
             >
               <span
                 className={`inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-xs font-bold transition-colors ${
                   isActive
-                    ? "bg-[#ff5a36] text-white"
+                    ? "bg-[#5451df] text-white"
                     : isDone
                       ? "bg-[#0c0c0c] text-white"
                       : "bg-[#f0f0ee] text-[#595959]"
@@ -60,7 +60,7 @@ export default function CheckoutWidget() {
               {isActive && (
                 <motion.span
                   layoutId="widget-progress"
-                  className="absolute bottom-0 left-4 right-4 h-0.5 rounded-full bg-[#ff5a36]/30 overflow-hidden"
+                  className="absolute bottom-0 left-4 right-4 h-0.5 rounded-full bg-[#5451df]/30 overflow-hidden"
                 >
                   <motion.span
                     key={active}
@@ -68,7 +68,7 @@ export default function CheckoutWidget() {
                     animate={{ scaleX: 1 }}
                     transition={{ duration: DURATION / 1000, ease: "linear" }}
                     style={{ transformOrigin: "left" }}
-                    className="block h-full bg-[#ff5a36]"
+                    className="block h-full bg-[#5451df]"
                   />
                 </motion.span>
               )}
@@ -79,11 +79,11 @@ export default function CheckoutWidget() {
 
       {/* Screen frame */}
       <div className="order-1 lg:order-2 relative">
-        <div className="pointer-events-none absolute -inset-4 rounded-[2rem] bg-[#ff5a36]/8 blur-3xl" />
+        <div className="pointer-events-none absolute -inset-4 rounded-[2rem] bg-[#5451df]/8 blur-3xl" />
         <div className="relative rounded-[1.4rem] border border-black/10 bg-white p-2 acta-shadow">
           {/* browser bar */}
           <div className="flex items-center gap-1.5 px-2 pb-2 pt-1">
-            <span className="h-2.5 w-2.5 rounded-full bg-[#ff5a36]" />
+            <span className="h-2.5 w-2.5 rounded-full bg-[#5451df]" />
             <span className="h-2.5 w-2.5 rounded-full bg-black/15" />
             <span className="h-2.5 w-2.5 rounded-full bg-black/15" />
             <span className="ml-3 truncate rounded-md bg-[#f0f0ee] px-3 py-1 font-mono text-[10px] text-[#595959]">

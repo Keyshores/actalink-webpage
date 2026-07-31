@@ -3,8 +3,8 @@
 @tailwind utilities;
 
 :root {
-    --acta-orange: #ff5a36;
-    --acta-orange-hover: #e04829;
+    --acta-orange: #5451df;
+    --acta-orange-hover: #4640c4;
     --acta-bg: #f9f9f8;
     --acta-surface: #ffffff;
     --acta-muted: #f0f0ee;
@@ -27,13 +27,13 @@
         --secondary-foreground: 0 0% 9%;
         --muted: 60 3% 94%;
         --muted-foreground: 0 0% 35%;
-        --accent: 11 100% 60%;
+        --accent: 244 68% 60%;
         --accent-foreground: 0 0% 100%;
         --destructive: 0 84.2% 60.2%;
         --destructive-foreground: 0 0% 98%;
         --border: 0 0% 90%;
         --input: 0 0% 90%;
-        --ring: 11 100% 60%;
+        --ring: 244 68% 60%;
         --radius: 0.75rem;
     }
 }

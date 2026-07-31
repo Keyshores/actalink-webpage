@@ -6,18 +6,18 @@ import { ASSETS, NAV, SOCIALS, CALENDAR_LINK, LAUNCH_APP_LINK } from "./data";
 export default function Footer() {
   return (
     <footer data-testid="site-footer" className="grain relative bg-[#0c0c0c] text-white overflow-hidden">
-      <div className="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 h-[400px] w-[700px] rounded-full bg-[#ff5a36]/12 blur-[130px]" />
+      <div className="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 h-[400px] w-[700px] rounded-full bg-[#5451df]/12 blur-[130px]" />
 
       {/* CTA */}
       <div className="relative z-10 mx-auto max-w-[1400px] px-4 sm:px-6 pt-24 sm:pt-32 pb-16 sm:pb-20 text-center">
         <Reveal>
-          <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#ff5a36]">
+          <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#5451df]">
             / Start accepting stablecoins
           </span>
           <h2 className="mt-6 font-display font-extrabold leading-[0.95] tracking-tight text-[clamp(2.4rem,7vw,5.5rem)]">
             Grow your business
             <br />
-            <span className="text-[#ff5a36]">&amp; your revenue.</span>
+            <span className="text-[#5451df]">&amp; your revenue.</span>
           </h2>
           <p className="mx-auto mt-6 max-w-xl text-base sm:text-lg text-white/60">
             Join thousands of teams using Actalink to accept crypto payments at
@@ -27,7 +27,7 @@ export default function Footer() {
             <a
               href={LAUNCH_APP_LINK}
               data-testid="footer-launch-btn"
-              className="group inline-flex items-center gap-2 rounded-full bg-[#ff5a36] px-8 py-4 text-sm font-semibold text-white transition-all duration-300 hover:bg-[#e04829] active:scale-95"
+              className="group inline-flex items-center gap-2 rounded-full bg-[#5451df] px-8 py-4 text-sm font-semibold text-white transition-all duration-300 hover:bg-[#4640c4] active:scale-95"
             >
               Launch Actalink
               <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />

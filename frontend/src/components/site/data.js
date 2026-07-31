@@ -1,13 +1,14 @@
 // Central content for the Actalink landing page
 import checkoutImg from "@/assets/checkout-screenshot.webp";
 import logoImg from "@/assets/actalink-logo.png";
+import bexoLogo from "@/assets/bexo-logo.png";
 import step1 from "@/assets/step1-choose-plan.webp";
 import step2 from "@/assets/step2-card.webp";
 import step3 from "@/assets/step3-connect-wallet.webp";
 import step4 from "@/assets/step4-wallet-email.webp";
 import step5 from "@/assets/step5-processing.webp";
 
-export const ASSETS = { checkoutImg, logoImg };
+export const ASSETS = { checkoutImg, logoImg, bexoLogo };
 
 export const WIDGET_STEPS = [
   {
@@ -43,7 +44,7 @@ export const WIDGET_STEPS = [
 ];
 
 export const CALENDAR_LINK = "https://calendar.app.google/NvQrVE19iJybn93J8";
-export const LAUNCH_APP_LINK = "#";
+export const LAUNCH_APP_LINK = "https://app.acta.link";
 export const LAUNCH_BEXO_LINK = "https://bexowallet.com/";
 export const DOCS_LINK = "https://docs.acta.link";
 
@@ -53,6 +54,7 @@ export const NAV = [
   { label: "Compare", href: "#compare" },
   { label: "Networks", href: "#networks" },
   { label: "Developers", href: "#developers" },
+  { label: "Blog", href: "#blog" },
 ];
 
 export const MERCHANT_PRODUCTS = [
@@ -92,6 +94,42 @@ export const FINTECH_PRODUCT = {
   desc: "Embed Actalink Paylinks into your fintech app or neobank. Enable your users to issue and receive payments directly inside your product. Integrate in hours. Grow revenue.",
   status: "For Fintechs",
 };
+
+export const CONSUMER_PRODUCT = {
+  title: "Bexo — Banking On-Chain",
+  tagline: "Track and manage payments with self custody",
+  desc: "Bexo is the consumer wallet on the Actalink network. Send, receive and manage stablecoin payments from a single self-custodial app — you always hold your keys.",
+  features: [
+    "Self-custodial — your keys, your funds",
+    "Track incoming & outgoing payments live",
+    "Multi-chain stablecoin balances in one place",
+    "Pay any Actalink merchant in a tap",
+  ],
+};
+
+export const BLOG_POSTS = [
+  {
+    tag: "Product",
+    date: "Dec 2025",
+    title: "Introducing On-Chain Point of Sale for in-person crypto payments",
+    excerpt: "Accept stablecoins in-store with a QR scan or card tap — no terminal, no chargebacks.",
+    read: "4 min read",
+  },
+  {
+    tag: "Engineering",
+    date: "Nov 2025",
+    title: "How gasless settlement works under the hood",
+    excerpt: "A deep dive into the relayer architecture that removes wallet friction for your customers.",
+    read: "7 min read",
+  },
+  {
+    tag: "Guides",
+    date: "Nov 2025",
+    title: "Ship subscription billing in stablecoins in under an hour",
+    excerpt: "From API key to your first recurring payment link — a step-by-step integration guide.",
+    read: "5 min read",
+  },
+];
 
 export const PRICING = [
   { name: "Payment Links", fee: "0.2%", note: "Per successful payment" },

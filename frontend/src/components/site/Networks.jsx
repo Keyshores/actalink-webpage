@@ -15,13 +15,13 @@ export default function Networks() {
       <div className="mx-auto max-w-[1400px] px-4 sm:px-6">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:items-end mb-14 sm:mb-20">
           <Reveal className="lg:col-span-7">
-            <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#ff5a36]">
+            <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#5451df]">
               / Networks
             </span>
             <h2 className="mt-4 font-display font-bold leading-[0.98] tracking-tight text-[clamp(2rem,5vw,3.75rem)]">
               One integration.
               <br />
-              <span className="text-[#ff5a36]">Every major chain.</span>
+              <span className="text-[#5451df]">Every major chain.</span>
             </h2>
           </Reveal>
           <Reveal delay={0.1} className="lg:col-span-5">
@@ -67,7 +67,7 @@ export default function Networks() {
                 <p className="font-mono text-[11px] uppercase tracking-wider text-[#595959]">{s.label}</p>
                 <p className="mt-2 font-display text-4xl font-semibold">{s.value}</p>
               </div>
-              <s.icon className="h-8 w-8 text-[#ff5a36]" />
+              <s.icon className="h-8 w-8 text-[#5451df]" />
             </Reveal>
           ))}
         </div>

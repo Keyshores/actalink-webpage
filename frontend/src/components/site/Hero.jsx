@@ -24,8 +24,8 @@ export default function Hero() {
       className="relative overflow-hidden pt-36 sm:pt-44 lg:pt-52 pb-16 sm:pb-24"
     >
       {/* soft ambient blobs */}
-      <div className="pointer-events-none absolute -top-40 -right-32 h-[520px] w-[520px] rounded-full bg-[#ff5a36]/10 blur-[120px]" />
-      <div className="pointer-events-none absolute top-40 -left-40 h-[420px] w-[420px] rounded-full bg-[#ff5a36]/5 blur-[120px]" />
+      <div className="pointer-events-none absolute -top-40 -right-32 h-[520px] w-[520px] rounded-full bg-[#5451df]/10 blur-[120px]" />
+      <div className="pointer-events-none absolute top-40 -left-40 h-[420px] w-[420px] rounded-full bg-[#5451df]/5 blur-[120px]" />
 
       <div className="relative z-10 mx-auto max-w-[1400px] px-4 sm:px-6">
         {/* headline */}
@@ -54,7 +54,7 @@ export default function Hero() {
             <a
               href={LAUNCH_APP_LINK}
               data-testid="hero-launch-btn"
-              className="group inline-flex items-center gap-2 rounded-full bg-[#ff5a36] px-7 py-4 text-sm font-semibold text-white transition-all duration-300 hover:bg-[#e04829] active:scale-95 acta-shadow"
+              className="group inline-flex items-center gap-2 rounded-full bg-[#5451df] px-7 py-4 text-sm font-semibold text-white transition-all duration-300 hover:bg-[#4640c4] active:scale-95 acta-shadow"
             >
               Launch Actalink
               <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -66,7 +66,7 @@ export default function Hero() {
                   data-testid="hero-watch-demo-btn"
                   className="group inline-flex items-center gap-2.5 rounded-full border border-black/15 bg-white/70 px-7 py-4 text-sm font-semibold text-[#0c0c0c] backdrop-blur transition-all duration-300 hover:border-[#0c0c0c] active:scale-95"
                 >
-                  <span className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-[#0c0c0c] text-white transition-colors group-hover:bg-[#ff5a36]">
+                  <span className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-[#0c0c0c] text-white transition-colors group-hover:bg-[#5451df]">
                     <Play className="h-3 w-3 fill-current" />
                   </span>
                   Watch Demo
@@ -82,7 +82,7 @@ export default function Hero() {
                   </DialogTitle>
                 </DialogHeader>
                 <div className="relative aspect-video m-6 mt-4 flex flex-col items-center justify-center rounded-xl border border-white/10 bg-[radial-gradient(circle_at_center,#1a1a1a,#0c0c0c)]">
-                  <span className="inline-flex h-16 w-16 items-center justify-center rounded-full bg-[#ff5a36] text-white">
+                  <span className="inline-flex h-16 w-16 items-center justify-center rounded-full bg-[#5451df] text-white">
                     <Play className="h-6 w-6 fill-current" />
                   </span>
                   <p className="mt-5 text-sm text-white/60">Product walkthrough</p>
@@ -91,7 +91,7 @@ export default function Hero() {
                     target="_blank"
                     rel="noopener noreferrer"
                     data-testid="demo-book-call-link"
-                    className="mt-4 inline-flex items-center gap-1.5 rounded-full bg-white px-5 py-2.5 text-xs font-semibold text-[#0c0c0c] hover:bg-[#ff5a36] hover:text-white transition"
+                    className="mt-4 inline-flex items-center gap-1.5 rounded-full bg-white px-5 py-2.5 text-xs font-semibold text-[#0c0c0c] hover:bg-[#5451df] hover:text-white transition"
                   >
                     Book a live demo <ArrowUpRight className="h-3.5 w-3.5" />
                   </a>

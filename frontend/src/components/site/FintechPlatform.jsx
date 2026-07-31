@@ -23,19 +23,19 @@ export default function Developers() {
       data-testid="developers-section"
       className="grain relative bg-[#0c0c0c] text-white py-24 sm:py-32 lg:py-40 overflow-hidden"
     >
-      <div className="pointer-events-none absolute top-0 right-0 h-[500px] w-[500px] rounded-full bg-[#ff5a36]/12 blur-[130px]" />
+      <div className="pointer-events-none absolute top-0 right-0 h-[500px] w-[500px] rounded-full bg-[#5451df]/12 blur-[130px]" />
 
       <div className="relative z-10 mx-auto max-w-[1400px] px-4 sm:px-6">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-14 lg:gap-20 items-center">
           <div>
             <Reveal>
-              <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#ff5a36]">
+              <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#5451df]">
                 / Developers
               </span>
               <h2 className="mt-4 font-display font-bold leading-[1] tracking-tight text-[clamp(2rem,5vw,3.75rem)]">
                 Built for
                 <br />
-                <span className="text-[#ff5a36]">developers.</span>
+                <span className="text-[#5451df]">developers.</span>
               </h2>
               <p className="mt-6 max-w-lg text-base sm:text-lg leading-relaxed text-white/60">
                 An API-first payment stack with clean endpoints, live webhooks
@@ -54,7 +54,7 @@ export default function Developers() {
                     y={0}
                     className="bg-[#0c0c0c] p-6 hover:bg-white/[0.04] transition-colors duration-400"
                   >
-                    <Icon className="h-5 w-5 text-[#ff5a36]" />
+                    <Icon className="h-5 w-5 text-[#5451df]" />
                     <h3 className="mt-4 text-base font-semibold">{f.title}</h3>
                     <p className="mt-1.5 text-sm leading-relaxed text-white/50">{f.desc}</p>
                   </Reveal>
@@ -69,7 +69,7 @@ export default function Developers() {
                   target="_blank"
                   rel="noopener noreferrer"
                   data-testid="developers-docs-btn"
-                  className="group inline-flex items-center gap-2 rounded-full bg-[#ff5a36] px-7 py-4 text-sm font-bold text-white transition-all duration-300 hover:bg-[#e04829] active:scale-95"
+                  className="group inline-flex items-center gap-2 rounded-full bg-[#5451df] px-7 py-4 text-sm font-bold text-white transition-all duration-300 hover:bg-[#4640c4] active:scale-95"
                 >
                   Read the docs
                   <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -94,7 +94,7 @@ export default function Developers() {
           <Reveal delay={0.1} className="relative">
             <div className="rounded-2xl border border-white/10 bg-[#111] overflow-hidden acta-shadow">
               <div className="flex items-center gap-2 border-b border-white/10 px-5 py-3.5">
-                <span className="h-3 w-3 rounded-full bg-[#ff5a36]" />
+                <span className="h-3 w-3 rounded-full bg-[#5451df]" />
                 <span className="h-3 w-3 rounded-full bg-white/15" />
                 <span className="h-3 w-3 rounded-full bg-white/15" />
                 <span className="ml-3 font-mono text-xs text-white/40">actalink.js</span>

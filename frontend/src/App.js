@@ -9,6 +9,7 @@ import Developers from "@/components/site/FintechPlatform";
 import Compare from "@/components/site/Compare";
 import Pricing from "@/components/site/Pricing";
 import Networks from "@/components/site/Networks";
+import Blog from "@/components/site/Blog";
 import Footer from "@/components/site/Footer";
 
 function App() {
@@ -58,6 +59,7 @@ function App() {
         <Compare />
         <Networks />
         <Developers />
+        <Blog />
       </main>
       <Footer />
     </div>

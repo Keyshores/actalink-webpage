@@ -8,13 +8,13 @@ export default function Pricing() {
       <div className="mx-auto max-w-[1400px] px-4 sm:px-6">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:items-end mb-14 sm:mb-20">
           <Reveal className="lg:col-span-7">
-            <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#ff5a36]">
+            <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#5451df]">
               / Pricing
             </span>
             <h2 className="mt-4 font-display font-bold leading-[0.98] tracking-tight text-[clamp(2rem,5vw,3.75rem)]">
               Simple, usage-based
               <br />
-              <span className="text-[#ff5a36]">pricing.</span>
+              <span className="text-[#5451df]">pricing.</span>
             </h2>
           </Reveal>
           <Reveal delay={0.1} className="lg:col-span-5">
@@ -30,7 +30,7 @@ export default function Pricing() {
           {/* Free access big cell */}
           <Reveal y={0} className="md:col-span-1 md:row-span-2 rounded-3xl bg-[#0c0c0c] text-white p-8 sm:p-10 flex flex-col justify-between hover-lift">
             <div>
-              <span className="font-mono text-[11px] uppercase tracking-[0.18em] text-[#ff5a36]">
+              <span className="font-mono text-[11px] uppercase tracking-[0.18em] text-[#5451df]">
                 Get started
               </span>
               <p className="mt-6 font-display text-6xl font-semibold leading-none">Free</p>
@@ -39,12 +39,12 @@ export default function Pricing() {
               <ul className="mt-8 space-y-3">
                 {PRICING_FREE.map((f) => (
                   <li key={f.name} className="flex items-center gap-2.5 text-sm">
-                    <Check className="h-4 w-4 text-[#ff5a36] shrink-0" />
+                    <Check className="h-4 w-4 text-[#5451df] shrink-0" />
                     <span className="text-white/80">{f.name}</span>
                   </li>
                 ))}
                 <li className="flex items-center gap-2.5 text-sm">
-                  <Check className="h-4 w-4 text-[#ff5a36] shrink-0" />
+                  <Check className="h-4 w-4 text-[#5451df] shrink-0" />
                   <span className="text-white/80">Webhooks & API keys</span>
                 </li>
               </ul>
@@ -52,7 +52,7 @@ export default function Pricing() {
             <a
               href={LAUNCH_APP_LINK}
               data-testid="pricing-launch-btn"
-              className="group mt-10 inline-flex items-center justify-center gap-2 rounded-full bg-white px-6 py-3.5 text-sm font-semibold text-[#0c0c0c] transition-all duration-300 hover:bg-[#ff5a36] hover:text-white active:scale-95"
+              className="group mt-10 inline-flex items-center justify-center gap-2 rounded-full bg-white px-6 py-3.5 text-sm font-semibold text-[#0c0c0c] transition-all duration-300 hover:bg-[#5451df] hover:text-white active:scale-95"
             >
               Launch App
               <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -66,7 +66,7 @@ export default function Pricing() {
               delay={i * 0.05}
               y={0}
               data-testid={`pricing-tier-${i + 1}`}
-              className="rounded-3xl border border-black/10 bg-white p-7 sm:p-8 hover-lift hover:border-[#ff5a36]/40"
+              className="rounded-3xl border border-black/10 bg-white p-7 sm:p-8 hover-lift hover:border-[#5451df]/40"
             >
               <div className="flex items-baseline justify-between gap-3">
                 <h3 className="text-base font-semibold tracking-tight">{p.name}</h3>
@@ -79,9 +79,9 @@ export default function Pricing() {
           ))}
 
           {/* Contact cell */}
-          <Reveal y={0} className="md:col-span-2 rounded-3xl border border-[#ff5a36]/30 bg-[#ff5a36]/[0.06] p-7 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-5 hover-lift">
+          <Reveal y={0} className="md:col-span-2 rounded-3xl border border-[#5451df]/30 bg-[#5451df]/[0.06] p-7 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-5 hover-lift">
             <div>
-              <span className="font-mono text-[11px] uppercase tracking-[0.18em] text-[#e04829]">
+              <span className="font-mono text-[11px] uppercase tracking-[0.18em] text-[#4640c4]">
                 Fintech Platform / SDK
               </span>
               <h3 className="mt-3 font-display text-2xl font-semibold tracking-tight">
@@ -97,7 +97,7 @@ export default function Pricing() {
               target="_blank"
               rel="noopener noreferrer"
               data-testid="pricing-contact-btn"
-              className="group inline-flex shrink-0 items-center gap-2 rounded-full bg-[#0c0c0c] px-7 py-4 text-sm font-semibold text-white transition-all duration-300 hover:bg-[#ff5a36] active:scale-95"
+              className="group inline-flex shrink-0 items-center gap-2 rounded-full bg-[#0c0c0c] px-7 py-4 text-sm font-semibold text-white transition-all duration-300 hover:bg-[#5451df] active:scale-95"
             >
               Contact us
               <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
