@@ -55,3 +55,8 @@ Editorial Fintech / Swiss Brutalist. Light off-white base (#F9F9F8), coral accen
 - Added reusable SectionHeader (bold title + full-width divider) applied to Pricing, Compare, Networks, Developers (dark variant), Blog — matching the Products header style.
 - Footer: removed giant actalink wordmark; added About Us / Terms / Privacy legal nav + real social handles (x.com/actalinkhq, linkedin/actalink, youtube/@actalink).
 - Added react-router routes: /about-us, /terms, /privacy rendered via LegalPage from legalContent.js (content sourced from acta.link). Header logo now routes home.
+
+## Iteration 6 (2026-08-01)
+- Added Blog listing page (/blogs): featured post + 3-col grid, sourced from acta.link/blogs (5 posts in blogPosts.js).
+- Added Blog detail page (/blogs/:slug): full article (featured post has complete verbatim content), meta, "more articles". Routes added; home Blog teaser + nav "Blog" now link to /blogs.
+- Networks section now uses real chain logos (Ethereum/Base/Polygon/Arbitrum/BNB/Optimism) from Trust Wallet assets, stored in src/assets/chains/.

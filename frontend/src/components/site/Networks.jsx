@@ -31,8 +31,8 @@ export default function Networks() {
               data-testid={`network-${n.name.toLowerCase().replace(/\s+/g, "-")}`}
               className="group bg-[#f9f9f8] hover:bg-white transition-colors duration-400 p-6 sm:p-8 flex flex-col items-start gap-4"
             >
-              <span className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-black/10 bg-white font-display text-lg font-bold group-hover:bg-[#0c0c0c] group-hover:text-white transition-colors duration-400">
-                {n.name[0]}
+              <span className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-black/10 bg-white overflow-hidden transition-transform duration-400 group-hover:scale-110">
+                <img src={n.logo} alt={n.name} className="h-7 w-7 object-contain" loading="lazy" />
               </span>
               <div>
                 <p className="text-sm font-semibold tracking-tight">{n.name}</p>

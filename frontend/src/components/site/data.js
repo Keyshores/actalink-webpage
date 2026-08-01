@@ -2,6 +2,12 @@
 import checkoutImg from "@/assets/checkout-screenshot.webp";
 import logoImg from "@/assets/actalink-logo.png";
 import bexoLogo from "@/assets/bexo-logo.png";
+import chEthereum from "@/assets/chains/ethereum.png";
+import chBase from "@/assets/chains/base.png";
+import chPolygon from "@/assets/chains/polygon.png";
+import chArbitrum from "@/assets/chains/arbitrum.png";
+import chBinance from "@/assets/chains/binance.png";
+import chOptimism from "@/assets/chains/optimism.png";
 import step1 from "@/assets/step1-choose-plan.webp";
 import step2 from "@/assets/step2-card.webp";
 import step3 from "@/assets/step3-connect-wallet.webp";
@@ -54,7 +60,7 @@ export const NAV = [
   { label: "Compare", href: "#compare" },
   { label: "Networks", href: "#networks" },
   { label: "Developers", href: "#developers" },
-  { label: "Blog", href: "#blog" },
+  { label: "Blog", href: "/blogs" },
 ];
 
 export const MERCHANT_PRODUCTS = [
@@ -155,12 +161,12 @@ export const COMPARE_ROWS = [
 ];
 
 export const NETWORKS = [
-  { name: "Ethereum", type: "L1" },
-  { name: "Base", type: "L2" },
-  { name: "Polygon", type: "L2" },
-  { name: "Arbitrum", type: "L2" },
-  { name: "BNB Chain", type: "L1" },
-  { name: "Optimism", type: "L2" },
+  { name: "Ethereum", type: "L1", logo: chEthereum },
+  { name: "Base", type: "L2", logo: chBase },
+  { name: "Polygon", type: "L2", logo: chPolygon },
+  { name: "Arbitrum", type: "L2", logo: chArbitrum },
+  { name: "BNB Chain", type: "L1", logo: chBinance },
+  { name: "Optimism", type: "L2", logo: chOptimism },
 ];
 
 export const DEV_FEATURES = [

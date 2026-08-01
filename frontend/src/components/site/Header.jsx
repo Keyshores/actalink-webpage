@@ -40,17 +40,25 @@ export default function Header() {
           </Link>
 
           <nav className="hidden lg:flex items-center gap-7">
-            {NAV.map((item) => (
-              <a
-                key={item.label}
-                href={item.href}
-                data-testid={`nav-${item.label.toLowerCase().replace(/[^a-z]+/g, "-").replace(/-+$/, "")}`}
-                className="group relative text-[13px] font-semibold tracking-tight text-[#0c0c0c]/70 hover:text-[#0c0c0c] transition-colors"
-              >
-                {item.label}
+            {NAV.map((item) => {
+              const cls =
+                "group relative text-[13px] font-semibold tracking-tight text-[#0c0c0c]/70 hover:text-[#0c0c0c] transition-colors";
+              const tid = `nav-${item.label.toLowerCase().replace(/[^a-z]+/g, "-").replace(/-+$/, "")}`;
+              const underline = (
                 <span className="absolute -bottom-1 left-0 h-px w-0 bg-[#5451df] transition-all duration-300 group-hover:w-full" />
-              </a>
-            ))}
+              );
+              return item.href.startsWith("/") ? (
+                <Link key={item.label} to={item.href} data-testid={tid} className={cls}>
+                  {item.label}
+                  {underline}
+                </Link>
+              ) : (
+                <a key={item.label} href={item.href} data-testid={tid} className={cls}>
+                  {item.label}
+                  {underline}
+                </a>
+              );
+            })}
           </nav>
 
           <div className="flex items-center gap-2">
