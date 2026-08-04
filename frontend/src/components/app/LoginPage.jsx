@@ -1,4 +1,4 @@
-import { useRef, useState } from "react";
+import { useRef, useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { useNavigate } from "react-router-dom";
 import { ArrowRight, ArrowLeft, Mail, Check, X, CalendarClock } from "lucide-react";
@@ -25,15 +25,53 @@ export default function LoginPage() {
   const [email, setEmail] = useState("");
   const [otp, setOtp] = useState(["", "", "", "", "", ""]);
   const [pending, setPending] = useState(false);
+  const [error, setError] = useState("");
+  const [resendIn, setResendIn] = useState(0);
   const inputs = useRef([]);
+
+  // resend countdown while on the OTP step
+  useEffect(() => {
+    if (step !== "otp") return undefined;
+    setResendIn(30);
+    setError("");
+    setOtp(["", "", "", "", "", ""]);
+    setTimeout(() => inputs.current[0]?.focus(), 50);
+    const id = setInterval(() => {
+      setResendIn((s) => (s <= 1 ? 0 : s - 1));
+    }, 1000);
+    return () => clearInterval(id);
+  }, [step]);
 
   const proceed = () => {
     if (role === "merchant") navigate("/app");
     else setPending(true);
   };
 
+  const handleVerify = () => {
+    const code = otp.join("");
+    if (code.length < 6) {
+      setError("Please enter all 6 digits.");
+      return;
+    }
+    if (code === "000000") {
+      setError("That code is invalid or has expired. Please try again.");
+      return;
+    }
+    setError("");
+    proceed();
+  };
+
+  const resend = () => {
+    if (resendIn > 0) return;
+    setResendIn(30);
+    setError("");
+    setOtp(["", "", "", "", "", ""]);
+    inputs.current[0]?.focus();
+  };
+
   const setDigit = (i, v) => {
     if (!/^\d?$/.test(v)) return;
+    if (error) setError("");
     const next = [...otp];
     next[i] = v;
     setOtp(next);
@@ -197,17 +235,40 @@ export default function LoginPage() {
                         onKeyDown={(e) => {
                           if (e.key === "Backspace" && !otp[i] && i > 0) inputs.current[i - 1]?.focus();
                         }}
-                        className="h-12 w-11 rounded-xl border border-black/15 bg-white text-center text-lg font-bold text-[#0c0c0c] outline-none focus:border-[#5451df]"
+                        className={`h-12 w-11 rounded-xl border bg-white text-center text-lg font-bold text-[#0c0c0c] outline-none transition-colors focus:border-[#5451df] ${
+                          error ? "border-red-400 bg-red-50" : "border-black/15"
+                        }`}
                       />
                     ))}
                   </div>
-                  <p className="mt-2 font-mono text-[10px] uppercase tracking-wider text-[#9a9a9a]">
-                    Demo · enter any 6 digits
-                  </p>
+                  {error ? (
+                    <p data-testid="login-otp-error" className="mt-2.5 text-xs font-semibold text-red-500">
+                      {error}
+                    </p>
+                  ) : (
+                    <p className="mt-2 font-mono text-[10px] uppercase tracking-wider text-[#9a9a9a]">
+                      Demo · enter any 6 digits (try 000000 for an error)
+                    </p>
+                  )}
+                  <div className="mt-2 flex items-center gap-2 text-xs text-[#595959]">
+                    <span>Didn&apos;t get a code?</span>
+                    <button
+                      data-testid="login-otp-resend"
+                      onClick={resend}
+                      disabled={resendIn > 0}
+                      className={`font-semibold ${
+                        resendIn > 0 ? "cursor-not-allowed text-[#9a9a9a]" : "text-[#5451df] hover:text-[#4640c4]"
+                      }`}
+                    >
+                      {resendIn > 0
+                        ? `Resend in 0:${String(resendIn).padStart(2, "0")}`
+                        : "Resend code"}
+                    </button>
+                  </div>
                   <button
                     data-testid="login-otp-verify"
                     disabled={!otpFilled}
-                    onClick={proceed}
+                    onClick={handleVerify}
                     className="mt-4 inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#5451df] px-7 py-3.5 text-sm font-bold text-white transition hover:bg-[#4640c4] active:scale-95 disabled:opacity-40"
                   >
                     {role === "merchant" ? "Verify & continue" : "Request account access"}

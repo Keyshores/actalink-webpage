@@ -50,6 +50,8 @@ export const WIDGET_STEPS = [
 ];
 
 export const CALENDAR_LINK = "https://calendar.app.google/NvQrVE19iJybn93J8";
+export const DEMO_VIDEO_ID = "ovhsVXCTK8o";
+export const DEMO_VIDEO_URL = "https://www.youtube.com/watch?v=ovhsVXCTK8o";
 export const LAUNCH_APP_LINK = "/login";
 export const LAUNCH_BEXO_LINK = "https://bexowallet.com/";
 export const DOCS_LINK = "https://docs.acta.link";

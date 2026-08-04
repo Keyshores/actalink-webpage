@@ -10,7 +10,7 @@ import {
 } from "@/components/ui/dialog";
 import { MaskedLines } from "./Motion";
 import CheckoutWidget from "./CheckoutWidget";
-import { LAUNCH_APP_LINK, NETWORKS, CALENDAR_LINK } from "./data";
+import { LAUNCH_APP_LINK, NETWORKS, CALENDAR_LINK, DEMO_VIDEO_ID, DEMO_VIDEO_URL } from "./data";
 
 const EASE = [0.16, 1, 0.3, 1];
 
@@ -81,20 +81,37 @@ export default function Hero() {
                     Actalink in action
                   </DialogTitle>
                 </DialogHeader>
-                <div className="relative aspect-video m-6 mt-4 flex flex-col items-center justify-center rounded-xl border border-white/10 bg-[radial-gradient(circle_at_center,#1a1a1a,#0c0c0c)]">
-                  <span className="inline-flex h-16 w-16 items-center justify-center rounded-full bg-[#5451df] text-white">
-                    <Play className="h-6 w-6 fill-current" />
-                  </span>
-                  <p className="mt-5 text-sm text-white/60">Product walkthrough</p>
+                <div className="relative m-6 mt-4 overflow-hidden rounded-xl border border-white/10 bg-black">
                   <a
-                    href={CALENDAR_LINK}
+                    href={DEMO_VIDEO_URL}
                     target="_blank"
                     rel="noopener noreferrer"
-                    data-testid="demo-book-call-link"
-                    className="mt-4 inline-flex items-center gap-1.5 rounded-full bg-white px-5 py-2.5 text-xs font-semibold text-[#0c0c0c] hover:bg-[#5451df] hover:text-white transition"
+                    data-testid="demo-video-link"
+                    className="group relative block aspect-video w-full overflow-hidden"
                   >
-                    Book a live demo <ArrowUpRight className="h-3.5 w-3.5" />
+                    <img
+                      src={`https://img.youtube.com/vi/${DEMO_VIDEO_ID}/hqdefault.jpg`}
+                      alt="Actalink product demo"
+                      className="absolute inset-0 h-full w-full object-cover opacity-70 transition-opacity duration-300 group-hover:opacity-90"
+                    />
+                    <span className="absolute inset-0 flex items-center justify-center">
+                      <span className="flex h-16 w-16 items-center justify-center rounded-full bg-[#5451df] text-white shadow-lg transition-transform duration-300 group-hover:scale-110">
+                        <Play className="ml-0.5 h-6 w-6 fill-current" />
+                      </span>
+                    </span>
                   </a>
+                  <div className="flex items-center justify-between gap-3 px-4 py-3">
+                    <p className="text-xs text-white/50">Actalink product walkthrough · YouTube</p>
+                    <a
+                      href={CALENDAR_LINK}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      data-testid="demo-book-call-link"
+                      className="inline-flex items-center gap-1.5 rounded-full bg-white px-4 py-2 text-xs font-semibold text-[#0c0c0c] hover:bg-[#5451df] hover:text-white transition"
+                    >
+                      Book a live demo <ArrowUpRight className="h-3.5 w-3.5" />
+                    </a>
+                  </div>
                 </div>
               </DialogContent>
             </Dialog>
