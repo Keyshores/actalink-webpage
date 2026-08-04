@@ -2,7 +2,7 @@ import { useRef, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { useNavigate } from "react-router-dom";
 import { ArrowRight, ArrowLeft, Mail, Check, X, CalendarClock } from "lucide-react";
-import { CALENDAR_LINK } from "../site/data";
+import { CALENDAR_LINK, ASSETS } from "../site/data";
 
 const ROLES = [
   { key: "merchant", label: "Merchant", note: "Instant access" },
@@ -43,26 +43,40 @@ export default function LoginPage() {
   const otpFilled = otp.every((d) => d !== "");
 
   return (
-    <div className="relative min-h-screen w-full overflow-hidden bg-white">
+    <div className="grain relative min-h-screen w-full overflow-hidden bg-[#f9f9f8]">
       {/* diagonal indigo panel */}
       <div
-        className="pointer-events-none absolute inset-y-0 right-0 hidden sm:block w-[62%] bg-[linear-gradient(135deg,#5451df,#4640c4)]"
+        className="pointer-events-none absolute inset-y-0 right-0 hidden md:block w-[58%] bg-[linear-gradient(135deg,#5451df,#4640c4)]"
         style={{ clipPath: "polygon(30% 0, 100% 0, 100% 100%, 0% 100%)" }}
       >
-        <span className="absolute bottom-8 right-10 select-none font-display text-[13rem] font-extrabold leading-none text-white/10">
+        <div className="absolute right-14 top-1/2 hidden -translate-y-1/2 max-w-xs text-right lg:block">
+          <p className="font-display text-3xl font-extrabold leading-tight text-white">
+            Accept stablecoins.
+            <br />
+            Settle instantly.
+          </p>
+          <p className="mt-3 text-sm leading-relaxed text-white/70">
+            One API to accept, settle and reconcile stablecoins — gasless, across
+            every major chain.
+          </p>
+        </div>
+        <span className="absolute -bottom-6 right-8 select-none font-display text-[13rem] font-extrabold leading-none text-white/10">
           a
         </span>
       </div>
 
+      {/* soft ambient blob on the light side */}
+      <div className="pointer-events-none absolute -left-32 top-20 h-[380px] w-[380px] rounded-full bg-[#5451df]/8 blur-[120px]" />
+
+      {/* top bar */}
+      <div className="absolute inset-x-0 top-0 z-20 flex items-center px-6 py-6 sm:px-10">
+        <button onClick={() => navigate("/")} data-testid="login-logo" aria-label="Back to Actalink">
+          <img src={ASSETS.logoImg} alt="Actalink" className="h-7 w-auto" />
+        </button>
+      </div>
+
       <div className="relative z-10 mx-auto flex min-h-screen max-w-[1200px] flex-col justify-center px-6 sm:px-10">
         <div className="w-full max-w-md">
-          {/* brand mark */}
-          <button onClick={() => navigate("/")} data-testid="login-logo" className="mb-10 block" aria-label="Home">
-            <span className="flex h-16 w-16 items-center justify-center rounded-2xl bg-[#5451df] font-display text-4xl font-extrabold text-white">
-              a
-            </span>
-          </button>
-
           {/* role tabs */}
           <div className="mb-8 inline-flex rounded-full border border-black/10 bg-[#f0f0ee] p-1">
             {ROLES.map((r) => (
@@ -106,7 +120,7 @@ export default function LoginPage() {
                   <button
                     data-testid="login-email-btn"
                     onClick={() => setStep("email")}
-                    className="group inline-flex items-center gap-2 rounded-xl bg-[#5451df] px-6 py-3.5 text-sm font-bold text-white transition hover:bg-[#4640c4] active:scale-95"
+                    className="group inline-flex items-center gap-2 rounded-full bg-[#5451df] px-7 py-3.5 text-sm font-bold text-white transition hover:bg-[#4640c4] active:scale-95"
                   >
                     {role === "merchant" ? "Start with email" : "Create account with email"}
                     <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
@@ -114,7 +128,7 @@ export default function LoginPage() {
                   <button
                     data-testid="login-google-btn"
                     onClick={proceed}
-                    className="inline-flex items-center gap-2.5 rounded-xl border border-black/15 bg-white px-6 py-3.5 text-sm font-bold text-[#0c0c0c] transition hover:border-[#0c0c0c] active:scale-95"
+                    className="inline-flex items-center gap-2.5 rounded-full border border-black/15 bg-white px-7 py-3.5 text-sm font-bold text-[#0c0c0c] transition hover:border-[#0c0c0c] active:scale-95"
                   >
                     Start with <GoogleG />
                   </button>
@@ -148,7 +162,7 @@ export default function LoginPage() {
                     data-testid="login-email-continue"
                     disabled={!email.includes("@")}
                     onClick={() => setStep("otp")}
-                    className="mt-4 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#5451df] px-6 py-3.5 text-sm font-bold text-white transition hover:bg-[#4640c4] active:scale-95 disabled:opacity-40"
+                    className="mt-4 inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#5451df] px-7 py-3.5 text-sm font-bold text-white transition hover:bg-[#4640c4] active:scale-95 disabled:opacity-40"
                   >
                     Send code <ArrowRight className="h-4 w-4" />
                   </button>
@@ -194,7 +208,7 @@ export default function LoginPage() {
                     data-testid="login-otp-verify"
                     disabled={!otpFilled}
                     onClick={proceed}
-                    className="mt-4 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#5451df] px-6 py-3.5 text-sm font-bold text-white transition hover:bg-[#4640c4] active:scale-95 disabled:opacity-40"
+                    className="mt-4 inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#5451df] px-7 py-3.5 text-sm font-bold text-white transition hover:bg-[#4640c4] active:scale-95 disabled:opacity-40"
                   >
                     {role === "merchant" ? "Verify & continue" : "Request account access"}
                     <ArrowRight className="h-4 w-4" />
@@ -257,7 +271,7 @@ export default function LoginPage() {
                 target="_blank"
                 rel="noopener noreferrer"
                 data-testid="fintech-pending-schedule"
-                className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#5451df] px-6 py-3.5 text-sm font-bold text-white transition hover:bg-[#4640c4] active:scale-95"
+                className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#5451df] px-7 py-3.5 text-sm font-bold text-white transition hover:bg-[#4640c4] active:scale-95"
               >
                 <CalendarClock className="h-4 w-4" /> Schedule a call
               </a>
