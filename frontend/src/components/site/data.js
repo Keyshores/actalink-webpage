@@ -50,7 +50,7 @@ export const WIDGET_STEPS = [
 ];
 
 export const CALENDAR_LINK = "https://calendar.app.google/NvQrVE19iJybn93J8";
-export const LAUNCH_APP_LINK = "https://app.acta.link";
+export const LAUNCH_APP_LINK = "/login";
 export const LAUNCH_BEXO_LINK = "https://bexowallet.com/";
 export const DOCS_LINK = "https://docs.acta.link";
 

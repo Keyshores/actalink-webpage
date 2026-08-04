@@ -60,3 +60,9 @@ Editorial Fintech / Swiss Brutalist. Light off-white base (#F9F9F8), coral accen
 - Added Blog listing page (/blogs): featured post + 3-col grid, sourced from acta.link/blogs (5 posts in blogPosts.js).
 - Added Blog detail page (/blogs/:slug): full article (featured post has complete verbatim content), meta, "more articles". Routes added; home Blog teaser + nav "Blog" now link to /blogs.
 - Networks section now uses real chain logos (Ethereum/Base/Polygon/Arbitrum/BNB/Optimism) from Trust Wallet assets, stored in src/assets/chains/.
+
+## Iteration 7 (2026-08-04) — App login + dashboard (design/prototype, no backend)
+- /login: matches actalink webpage (indigo diagonal, "a" mark, "Start using Actalink"). Role tabs: Merchant | Fintech / Enterprise (combined per recommendation). Email+OTP (mocked, any 6 digits) and Google (mocked) entry.
+- Merchant → /app dashboard. Fintech/Enterprise → "Account request submitted" modal (Schedule a call → calendar, hello@acta.link) + a "demo: approved dashboard" link → /app/fintech.
+- Dashboard replicates merchant screenshot: sidebar (Home, Merchant, Payments, Developers, Settings, Workspace switcher, Support, Log out), Payment Links table with sample data, tabs, search, Active filter, Create new.
+- Marketing Header/Footer hidden on /login and /app routes. "Launch Actalink" now → /login. All indigo, front-end only (no backend, per user).

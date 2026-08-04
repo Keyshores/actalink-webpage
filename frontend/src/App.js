@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { Routes, Route } from "react-router-dom";
+import { Routes, Route, useLocation } from "react-router-dom";
 import Lenis from "lenis";
 import "@/App.css";
 import Header from "@/components/site/Header";
@@ -16,6 +16,8 @@ import LegalPage from "@/components/pages/LegalPage";
 import { ABOUT, TERMS, PRIVACY } from "@/components/pages/legalContent";
 import BlogList from "@/components/pages/BlogList";
 import BlogPost from "@/components/pages/BlogPost";
+import LoginPage from "@/components/app/LoginPage";
+import MerchantDashboard from "@/components/app/MerchantDashboard";
 
 function Home() {
   return (
@@ -68,9 +70,12 @@ function App() {
     };
   }, []);
 
+  const { pathname } = useLocation();
+  const isAppRoute = pathname === "/login" || pathname.startsWith("/app");
+
   return (
     <div className="App grain relative bg-[#f9f9f8] text-[#0c0c0c] antialiased">
-      <Header />
+      {!isAppRoute && <Header />}
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/blogs" element={<BlogList />} />
@@ -78,8 +83,11 @@ function App() {
         <Route path="/about-us" element={<LegalPage {...ABOUT} />} />
         <Route path="/terms" element={<LegalPage {...TERMS} />} />
         <Route path="/privacy" element={<LegalPage {...PRIVACY} />} />
+        <Route path="/login" element={<LoginPage />} />
+        <Route path="/app" element={<MerchantDashboard role="Merchant" />} />
+        <Route path="/app/fintech" element={<MerchantDashboard role="Fintech" />} />
       </Routes>
-      <Footer />
+      {!isAppRoute && <Footer />}
     </div>
   );
 }
