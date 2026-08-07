@@ -8,8 +8,27 @@ function Body({ text }) {
   return (
     <div className="space-y-4">
       {blocks.map((block, bi) => {
-        const lines = block.split("\n");
-        const isList = lines.every((l) => l.trim().startsWith("- "));
+        const trimmed = block.trim();
+        // Sub-heading: block that starts with "### "
+        if (trimmed.startsWith("### ")) {
+          const lines = trimmed.split("\n");
+          const heading = lines[0].replace(/^###\s+/, "");
+          const rest = lines.slice(1).join("\n").trim();
+          return (
+            <div key={bi} className="pt-2">
+              <h3 className="font-display text-[15px] sm:text-base font-bold tracking-tight text-[#0c0c0c]">
+                {heading}
+              </h3>
+              {rest && (
+                <p className="mt-2 whitespace-pre-line text-[15px] leading-relaxed text-[#595959]">
+                  {rest}
+                </p>
+              )}
+            </div>
+          );
+        }
+        const lines = trimmed.split("\n");
+        const isList = lines.length > 0 && lines.every((l) => l.trim().startsWith("- "));
         if (isList) {
           return (
             <ul key={bi} className="space-y-2">

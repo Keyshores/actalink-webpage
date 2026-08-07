@@ -185,6 +185,7 @@ export const SOCIALS = [
 ];
 
 export const LEGAL_NAV = [
+  { label: "Company", to: "/company" },
   { label: "About Us", to: "/about-us" },
   { label: "Terms", to: "/terms" },
   { label: "Privacy", to: "/privacy" },

@@ -25,6 +25,7 @@ export default function LoginPage() {
   const [email, setEmail] = useState("");
   const [otp, setOtp] = useState(["", "", "", "", "", ""]);
   const [pending, setPending] = useState(false);
+  const [success, setSuccess] = useState(false);
   const [error, setError] = useState("");
   const [resendIn, setResendIn] = useState(0);
   const inputs = useRef([]);
@@ -58,7 +59,8 @@ export default function LoginPage() {
       return;
     }
     setError("");
-    proceed();
+    setSuccess(true);
+    setTimeout(() => proceed(), 900);
   };
 
   const resend = () => {
@@ -293,6 +295,29 @@ export default function LoginPage() {
           </div>
         </div>
       </div>
+
+      {/* success toast — briefly shown after OTP verify before dashboard */}
+      <AnimatePresence>
+        {success && (
+          <motion.div
+            initial={{ opacity: 0, y: -20 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -20 }}
+            transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
+            data-testid="otp-success-toast"
+            className="fixed top-6 left-1/2 z-50 -translate-x-1/2 rounded-full border border-black/10 bg-white px-5 py-3 acta-shadow"
+          >
+            <div className="flex items-center gap-2.5">
+              <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#0c8a3e]/12 text-[#0c8a3e]">
+                <Check className="h-3.5 w-3.5" />
+              </span>
+              <p className="text-sm font-bold text-[#0c0c0c]">
+                Verified — taking you to your dashboard…
+              </p>
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
 
       {/* pending modal */}
       <AnimatePresence>

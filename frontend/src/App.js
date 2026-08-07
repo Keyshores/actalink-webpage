@@ -13,6 +13,7 @@ import Networks from "@/components/site/Networks";
 import Blog from "@/components/site/Blog";
 import Footer from "@/components/site/Footer";
 import LegalPage from "@/components/pages/LegalPage";
+import CompanyPage from "@/components/pages/CompanyPage";
 import { ABOUT, TERMS, PRIVACY } from "@/components/pages/legalContent";
 import BlogList from "@/components/pages/BlogList";
 import BlogPost from "@/components/pages/BlogPost";
@@ -80,6 +81,7 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="/blogs" element={<BlogList />} />
         <Route path="/blogs/:slug" element={<BlogPost />} />
+        <Route path="/company" element={<CompanyPage />} />
         <Route path="/about-us" element={<LegalPage {...ABOUT} />} />
         <Route path="/terms" element={<LegalPage {...TERMS} />} />
         <Route path="/privacy" element={<LegalPage {...PRIVACY} />} />
